@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-title-en="Khuta — Lamis Al-Anazi">خُطى — لميس العنزي</title>
+<meta name="description" content="Khuta: a small solar post that measures the ground temperature under pilgrims' feet, warns them with a language-free sign, and gives organizers a heat map. A project by Lamis Al-Anazi.">
+<meta property="og:title" content="Khuta — a project by Lamis Al-Anazi">
+<meta property="og:description" content="Ground heat under pilgrims' feet: measured, signed without language, mapped for organizers.">
+<meta property="og:image" content="https://lamis-alanazi.github.io/assets/img/khuta-hero.jpg">
+<meta name="theme-color" content="#100f19">
+<link rel="icon" href="../assets/img/la.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal,.intro{opacity:1;transform:none;animation:none}</style></noscript>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/la.png" alt=""><span class="ltr">Lamis Al-Anazi</span></a>
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="../#work" class="keep" data-en="All work">كل الأعمال</a>
+        <a href="../#contact" data-en="Contact">تواصل</a>
+      </nav>
+      <button class="lang" id="langBtn" type="button">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="crumb intro d1" href="../#work" data-en="← Back to work">→ العودة إلى الأعمال</a>
+      <span class="eyebrow intro d1">Case study · 2026</span>
+      <h1 class="intro d2" data-en="Khuta">خُطى</h1>
+      <div class="tagline gold intro d3" data-en="Every step hotter than the last.">كل خطوة أحرّ من التي قبلها.</div>
+      <p class="lead intro d4" data-en="A small solar post that measures the ground temperature under pilgrims' feet without contact, warns them with a sign anyone can understand in any language, and gives organizers a live heat map of the walkways.">عمود صغير يعمل بالطاقة الشمسية، يقيس حرارة الأرض تحت أقدام الحجاج دون لمس، وينبّههم برمز يفهمه الجميع بأي لغة، ويرسم للمنظّمين خريطة حرارية للممرات.</p>
+      <div class="badges intro d5">
+        <span class="badge" data-en="Personal project · Dec 2026 – present">مشروع شخصي · ديسمبر 2026 – الآن</span>
+        <span class="badge" data-en="Innovation in service of pilgrims">ابتكار لخدمة ضيوف الرحمن</span>
+        <span class="badge" data-en="Prototype v1.0">نموذج أولي v1.0</span>
+      </div>
+      <div class="cta intro d6">
+        <a class="btn primary" href="https://khuta-app-sa.netlify.app" target="_blank" rel="noopener"><span data-en="Visit the site">زيارة الموقع</span> <span class="arr" data-en="→">←</span></a>
+        <a class="btn" href="https://github.com/lamis-alanazi/khuta" target="_blank" rel="noopener" data-en="Source code">الكود المصدري</a>
+      </div>
+      <div class="p-cover reveal"><img src="../assets/img/khuta-hero.jpg" alt="Khuta website: the post sign inside a mihrab arch above the Mina walkway"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:24px">
+    <div class="wrap">
+      <div class="info">
+        <div class="card reveal"><small data-en="Type">نوع المشروع</small><b data-en="IoT device · web app">جهاز إنترنت أشياء · تطبيق ويب</b></div>
+        <div class="card reveal"><small data-en="Audience">الفئة المستهدفة</small><b data-en="Pilgrims walking in the holy sites, and walkway organizers">الحجاج المشاة في المشاعر، ومنظّمو الممرات</b></div>
+        <div class="card reveal"><small data-en="Built with">التقنيات</small><b class="ltr" style="display:block">ESP32 · MLX90614 · JavaScript · OpenSCAD</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num gold">01</span><h2 data-en="The problem">المشكلة</h2></div>
+      <div class="prose reveal">
+        <p data-en="In the Hajj summer, the road surface in the holy sites can reach 70°C according to the Roads General Authority, and skin can burn within seconds at around 60°C. Many pilgrims walk long distances, some of them elderly, diabetic, or barefoot. A study of diabetic pilgrims examined at Mina and Arafat clinics found foot injuries in 70.8% of them.">في صيف الحج قد تصل حرارة سطح الطرق في المشاعر إلى 70 درجة بحسب الهيئة العامة للطرق، وعند 60 درجة تقريبًا قد يحترق الجلد خلال ثوانٍ. ويمشي كثير من الحجاج مسافات طويلة، ومنهم كبار السن ومرضى السكري ومن يمشي حافيًا؛ وقد وجدت دراسة على الحجاج السكريين المفحوصين في عيادات منى وعرفات إصابات في القدم لدى 70.8% منهم.</p>
+        <p data-en="Weather apps only estimate ground heat from the air, and a pilgrim rarely opens an app while walking. I wanted something that measures the ground itself, right where people walk, and speaks without words.">تطبيقات الطقس تقدّر حرارة الأرض من حرارة الجو فقط، ونادرًا ما يفتح الحاج تطبيقًا وهو يمشي. أردتُ شيئًا يقيس الأرض نفسها في مكان المشي، ويتكلّم دون كلمات.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num gold">02</span><h2 data-en="What it does">ماذا يقدّم المشروع</h2></div>
+      <div class="features">
+        <div class="card feature reveal"><div class="ic">🌡️</div><h3 data-en="Measures without contact">يقيس دون لمس</h3><p data-en="An infrared sensor (MLX90614) on a low pod reads the ground surface every second.">حساس أشعة تحت حمراء (MLX90614) مثبّت قريبًا من الأرض يقرأ حرارة السطح كل ثانية.</p></div>
+        <div class="card feature reveal"><div class="ic">🚦</div><h3 data-en="Warns without language">ينبّه دون لغة</h3><p data-en="An 8×8 LED sign: green is safe, yellow means sandals only, red means do not walk barefoot, with a short beep.">لوحة LED ‏8×8: الأخضر آمن، والأصفر بالنعال فقط، والأحمر لا تمشِ حافيًا، مع تنبيه صوتي قصير.</p></div>
+        <div class="card feature reveal"><div class="ic">🗺️</div><h3 data-en="Live heat map">خريطة حرارية حيّة</h3><p data-en="Each post sends its reading to a site that shows organizers the whole walkway, hour by hour.">يرسل كل عمود قراءته إلى موقع يعرض للمنظّمين الممر كاملًا، ساعة بساعة.</p></div>
+        <div class="card feature reveal"><div class="ic">🕒</div><h3 data-en="Safe walking times">أوقات المشي الآمنة</h3><p data-en="For each post, the site shows when the ground stays under 45°C, plus a daily CSV report.">يبيّن الموقع لكل عمود الأوقات التي تبقى فيها الأرض أقل من 45 درجة، مع تقرير يومي بصيغة CSV.</p></div>
+        <div class="card feature reveal"><div class="ic">❄️</div><h3 data-en="Measures cooling">يقيس أثر التبريد</h3><p data-en="It compares asphalt with cool pavement, shade and misting, to show where cooling works and where the ground is still hot.">يقارن الإسفلت بالرصيف البارد والظل والرذاذ، ليبيّن أين ينجح التبريد وأين ما زالت الأرض حارة.</p></div>
+        <div class="card feature reveal"><div class="ic">☀️</div><h3 data-en="Solar-powered">يعمل بالشمس</h3><p data-en="A small solar panel and battery: the hotter the day, the more power it has.">لوح شمسي صغير وبطارية: كلما اشتدّت الحرارة زادت الطاقة.</p></div>
+        <div class="card feature reveal"><div class="ic">🕌</div><h3 data-en="A 3D-printed body">جسم مطبوع ثلاثي الأبعاد</h3><p data-en="Five parts designed in OpenSCAD, a mihrab-arch front, printed in white PETG without supports and strapped to any pole.">خمس قطع صمّمتُها في OpenSCAD بواجهة على شكل قوس محراب، تُطبع بخامة PETG بيضاء دون دعامات، وتُثبّت على أي عمود.</p></div>
+        <div class="card feature reveal"><div class="ic">🌍</div><h3 data-en="For every pilgrim">لكل الحجاج</h3><p data-en="The site explains the warning in eight pilgrim languages, to show why the post speaks in pictures, not words.">يعرض الموقع التحذير بثماني لغات من لغات الحجاج، ليوضّح لماذا يتكلّم العمود بالرسم لا بالكلام.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num gold">03</span><h2 data-en="Screens">لقطات من المشروع</h2></div>
+      <div class="gallery">
+        <button class="reveal" data-full="../assets/img/khuta-map.jpg"><img src="../assets/img/khuta-map.jpg" alt="The walkway heat map at 1 pm with the selected post's reading" loading="lazy"></button>
+        <button class="reveal" data-full="../assets/img/khuta-sign.jpg"><img src="../assets/img/khuta-sign.jpg" alt="The three language-free signs on the post" loading="lazy"></button>
+        <button class="reveal" data-full="../assets/img/khuta-post.jpg"><img src="../assets/img/khuta-post.jpg" alt="Drawing of the post designed for 3D printing" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num gold">04</span><h2 data-en="By the numbers">بالأرقام</h2></div>
+      <div class="stats">
+        <div class="card stat reveal"><b class="gold" data-count="5">5</b><span data-en="electronic parts">قطع إلكترونية</span></div>
+        <div class="card stat reveal"><b class="gold" data-count="5">5</b><span data-en="3D-printed parts">قطع مطبوعة ثلاثية الأبعاد</span></div>
+        <div class="card stat reveal"><b class="gold" data-count="8">8</b><span data-en="languages explained">لغات في شرح التحذير</span></div>
+        <div class="card stat reveal"><b class="gold" data-count="3">3</b><span data-en="levels: safe · caution · danger">مستويات: آمن · انتبه · خطر</span></div>
+      </div>
+      <p class="note reveal" data-en="<b>In full transparency:</b> the heat-map numbers are an illustrative simulation calibrated to the published 70°C figure, until the first post is built. The firmware and the enclosure have not been tested on real hardware yet. The idea of a sign that lights up on a hot surface already exists (US patent US7087865B2, for stoves), so I call Khuta an innovation, not an invention: what's new is the place, the language-free signs, the map, and measuring the effect of cooling. It complements road cooling rather than competing with it."><b>بكل شفافية:</b> أرقام الخريطة الحرارية محاكاة توضيحية مضبوطة على رقم 70 درجة المنشور، إلى أن يُبنى العمود الأول. ولم يُختبر كود الجهاز ولا العلبة على قطع حقيقية بعد. وفكرة لوحة تضيء عند سخونة السطح موجودة سابقًا (براءة أمريكية US7087865B2 للمواقد)، لذلك أسمّي خُطى ابتكارًا لا اختراعًا؛ والجديد فيه: المكان، والرموز دون لغة، والخريطة، وقياس أثر التبريد. وهو يكمّل جهود تبريد الطرق ولا ينافسها.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num gold">05</span><h2 data-en="My role">دوري في المشروع</h2></div>
+      <ul class="role">
+        <li class="card reveal"><b data-en="Idea &amp; research">الفكرة والبحث</b><span data-en="Found the problem, gathered the sources, and checked for similar ideas.">رصدتُ المشكلة، وجمعتُ المصادر، وبحثتُ عن الأفكار المشابهة.</span></li>
+        <li class="card reveal"><b data-en="Device">الجهاز</b><span data-en="Chose the parts and wrote the ESP32 firmware: reading, sign, buzzer and Wi-Fi.">اخترتُ القطع، وبرمجتُ ESP32: القراءة، واللوحة، والتنبيه الصوتي، والاتصال.</span></li>
+        <li class="card reveal"><b data-en="Website">الموقع</b><span data-en="Designed and built the site, the heat map and the reports, using AI coding tools as an assistant.">صمّمتُ الموقع والخريطة والتقارير وطوّرتُها، مستعينةً بأدوات الذكاء الاصطناعي في البرمجة.</span></li>
+        <li class="card reveal"><b data-en="3D design">التصميم ثلاثي الأبعاد</b><span data-en="Designed the five-part enclosure in OpenSCAD and exported it ready for printing.">صمّمتُ العلبة من خمس قطع في OpenSCAD، وجهّزتُ ملفات الطباعة.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num gold">06</span><h2 data-en="What I learned">ما تعلّمته</h2></div>
+      <ul class="lessons">
+        <li class="card reveal" data-en="<b>The simplest warning wins.</b> A pilgrim reads a colour in a second; a sentence in the wrong language is never read."><b>أبسط تنبيه هو الأنجح.</b> يقرأ الحاج اللون في ثانية، أما الجملة بلغة لا يعرفها فلن تُقرأ أبدًا.</li>
+        <li class="card reveal" data-en="<b>The field is harder than the screen.</b> Heat, sun and dust change how a device must be designed: the battery, the sensor and the colour of the box all matter."><b>الميدان أصعب من الشاشة.</b> الحرارة والشمس والغبار تغيّر طريقة تصميم الجهاز: البطارية والحساس ولون العلبة كلها مهمة.</li>
+        <li class="card reveal" data-en="<b>Search before you claim.</b> Looking for similar ideas showed me exactly what is new in mine, and what isn't."><b>ابحث قبل أن تدّعي.</b> البحث عن الأفكار المشابهة بيّن لي بدقة ما الجديد في فكرتي، وما ليس جديدًا.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num gold">07</span><h2 data-en="What's next">الخطوات القادمة</h2></div>
+      <ol class="timeline reveal">
+        <li><time>v1.0 ✓</time><h3 data-en="Idea, site and design">الفكرة والموقع والتصميم</h3><p data-en="The live heat map, the firmware, and the enclosure files ready to print.">الخريطة الحرارية الحيّة، وكود الجهاز، وملفات العلبة الجاهزة للطباعة.</p></li>
+        <li class="next"><time data-en="Next">التالي</time><h3 data-en="The first post">العمود الأول</h3><p data-en="Print the enclosure, assemble the electronics, and compare its readings with a handheld infrared thermometer.">طباعة العلبة، وتركيب الإلكترونيات، ومقارنة قراءاته بميزان حرارة يدوي بالأشعة تحت الحمراء.</p></li>
+        <li class="next"><time data-en="Summer 2027">صيف 2027</time><h3 data-en="A summer test">اختبار في الصيف</h3><p data-en="Real measurements on asphalt, tiles and shade, to replace the simulation with real numbers.">قياسات حقيقية على الإسفلت والبلاط والظل، لتحلّ الأرقام الحقيقية محل المحاكاة.</p></li>
+        <li class="next"><time data-en="Later">لاحقًا</time><h3 data-en="A field trial">تجربة ميدانية</h3><p data-en="If a competent authority agrees, a trial on a real walkway.">إذا وافقت جهة مختصة، تجربة على ممر حقيقي.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="card contact reveal">
+        <span class="eyebrow">See it</span>
+        <h2 data-en="Walk the map yourself">امشِ على الخريطة بنفسك</h2>
+        <p data-en="Move the sun across the day and watch the walkway heat up and cool down.">حرّك الشمس على مدار اليوم، وشاهد الممر وهو يسخن ويبرد.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://khuta-app-sa.netlify.app" target="_blank" rel="noopener"><span class="ltr">khuta-app-sa.netlify.app</span></a>
+          <a class="btn" href="../#contact" data-en="Contact me">تواصل معي</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" role="dialog" aria-modal="true"><img src="" alt=""></div>
+<footer>
+  <div class="wrap">
+    <span class="ltr">© <span id="year">2026</span> Lamis Al-Anazi</span>
+    <nav><a href="https://www.linkedin.com/in/lamis-alanazi" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/lamis-alanazi" target="_blank" rel="noopener">GitHub</a><a href="mailto:lamisalanazi21@gmail.com" data-en="Email">البريد</a></nav>
+  </div>
+</footer>
+<script src="../assets/main.js"></script>
+</body>
+</html>
