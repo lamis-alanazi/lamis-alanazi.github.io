@@ -267,3 +267,11 @@ html[dir="rtl"] .kv dd.ltr{ text-align:right; }
 .theme-next{ margin-top:-24px; font-size:14px; color:var(--muted); text-align:center; }
 .theme-next b{ color:var(--ink); font-weight:600; margin-inline-start:6px; }
 html[lang="en"] .theme-head h3{ font-family:var(--serif); }
+
+/* second project card (Khuta): two links instead of one wrapping link */
+.feature-project.second{ margin-top:18px; }
+.feature-project.second .shot{ background:#faf6ee; }
+.feature-project.second .shot::after{ display:none; }
+.feature-project .links{ margin-top:auto; display:flex; gap:22px; flex-wrap:wrap; }
+.feature-project .links .more{ margin-top:0; }
+.feature-project .links .more:hover{ text-decoration:underline; text-underline-offset:4px; }
