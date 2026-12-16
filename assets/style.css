@@ -235,7 +235,9 @@ html[lang="en"] .p-hero h1{ font-family:var(--serif); }
 }
 
 /* certifications */
-.certs{ display:grid; grid-template-columns:1.5fr 1fr; gap:18px; }
+.certs{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.cert.next-cert{ grid-column:1 / -1; padding-block:20px; align-items:center; }
+.cert .cert-id{ word-break:break-all; font-size:13px; }
 .cert{ display:flex; gap:22px; padding:28px 30px; align-items:flex-start; transition:border-color .3s, transform .3s var(--ease); }
 .cert:hover{ border-color:var(--line); transform:translateY(-3px); }
 .cert .seal{ flex:none; width:64px; height:64px; border-radius:50%; display:grid; place-items:center; color:var(--gold); border:1px solid var(--line); background:radial-gradient(circle at 40% 30%, rgba(242,199,211,.12), transparent 70%); }
