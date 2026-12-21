@@ -128,9 +128,9 @@
         <h2 data-en="Two projects, two real problems">مشروعين، ومشكلتين حقيقيتين</h2>
         <p data-en="I built both from the idea to something you can try. Each one starts with the problem, then what I built and how.">بنيتهم من الفكرة لين صاروا شي تقدر تجربه. كل مشروع يبدأ بالمشكلة، وبعدها وش بنيت وكيف.</p>
       </div>
-      <div class="board rv" aria-label="Map of my work">
+      <div class="board rv">
         <span class="board-lbl" data-en="My work as a circuit of stars · pick a star to jump to it">أعمالي كدائرة من نجوم · اضغط أي نجمة وتوديك لها</span>
-        <svg viewBox="-70 0 1140 230" class="board-svg" role="img">
+        <svg viewBox="-70 0 1140 230" class="board-svg" role="group" aria-label="Map of my work: CodeShield, Khuta and two certificates">
           <defs>
             <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
@@ -150,8 +150,8 @@
           </g>
           <a href="#p-codeshield" class="node cs"><g transform="translate(200 65)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="180" y="70" text-anchor="end" data-en="CodeShield">كودشيلد</text></a>
           <a href="#p-khuta" class="node kh"><g transform="translate(200 165)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="180" y="170" text-anchor="end" data-en="Khuta">خُطى</text></a>
-          <a href="#certificates" class="node ce"><g transform="translate(800 65)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="820" y="70" text-anchor="start">IT Essentials 8</text></a>
-          <a href="#certificates" class="node ce"><g transform="translate(800 165)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="820" y="170" text-anchor="start" data-en="Cybersecurity intro">مقدمة الأمن السيبراني</text></a>
+          <a href="#cert-ite8" class="node ce"><g transform="translate(800 65)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="820" y="70" text-anchor="start">IT Essentials 8</text></a>
+          <a href="#cert-cyber" class="node ce"><g transform="translate(800 165)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="820" y="170" text-anchor="start" data-en="Cybersecurity intro">مقدمة الأمن السيبراني</text></a>
         </svg>
       </div>
 
@@ -391,7 +391,7 @@
         <h2 data-en="What I've completed">اللي أنهيته</h2>
       </div>
       <div class="certs">
-        <article class="card cert rv">
+        <article class="card cert rv" id="cert-ite8">
           <button class="cert-img" type="button" data-full="assets/img/cert-ite8.jpg" aria-label="Open the certificate"><img src="assets/img/cert-ite8.jpg" width="1400" height="948" decoding="async" alt="IT Essentials 8 certificate of completion" loading="lazy"></button>
           <div>
             <span class="meta ltr">DEC 2026 · CISCO</span>
@@ -400,7 +400,7 @@
             <span class="id ltr">ID 784fd134-4b41-4fbb-a1e5-163315ca73d8</span>
           </div>
         </article>
-        <article class="card cert rv">
+        <article class="card cert rv" id="cert-cyber">
           <button class="cert-img" type="button" data-full="assets/img/cert-cyber.jpg" aria-label="Open the certificate"><img src="assets/img/cert-cyber.jpg" width="1400" height="990" decoding="async" alt="Introduction to Cybersecurity training certificate, TVTC" loading="lazy"></button>
           <div>
             <span class="meta ltr">OCT 2026 · TVTC · 16 H</span>
