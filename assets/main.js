@@ -92,3 +92,11 @@
   }
   const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
 })();
+
+/* case pages: scroll progress + back to top */
+(() => {
+  const bar = document.querySelector(".progress"), top = document.querySelector(".totop");
+  const f = () => { const m = document.documentElement.scrollHeight - innerHeight; if (bar) bar.style.transform = `scaleX(${m > 0 ? scrollY / m : 0})`; if (top) top.classList.toggle("show", scrollY > 700); };
+  addEventListener("scroll", f, { passive:true }); f();
+  if (top) top.addEventListener("click", () => scrollTo({ top:0, behavior:"smooth" }));
+})();

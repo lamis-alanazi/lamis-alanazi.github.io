@@ -4,246 +4,469 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-title-en="Lamis Al-Anazi — Web Development & Cybersecurity">لميس العنزي — تطوير الويب والأمن السيبراني</title>
-<meta name="description" content="Lamis Al-Anazi — Software Technology student in Riyadh, focused on web development and cybersecurity. Creator of CodeShield.">
+<meta name="description" content="لميس العنزي، طالبة تقنية البرمجيات وتطوير أنظمة الويب في الرياض: تطوير الويب والأمن السيبراني وإنترنت الأشياء، وصاحبة مشروعي كودشيلد وخُطى. Lamis Al-Anazi, Software Technology student in Riyadh. Creator of CodeShield and Khuta.">
 <meta property="og:title" content="Lamis Al-Anazi — Software Engineer in the Making">
-<meta property="og:description" content="Web development · Cybersecurity · Secure coding. Projects, writing and contact.">
-<meta property="og:image" content="https://lamis-alanazi.github.io/assets/img/og.jpg">
+<meta property="og:description" content="Web development · Cybersecurity · IoT. Projects, certifications and contact.">
+<meta property="og:image" content="https://lamis-alanazi.github.io/assets/img/og.jpg?v=24">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#100f19">
-<link rel="icon" href="assets/img/la.png">
+<link rel="canonical" href="https://lamis-alanazi.github.io/">
+<meta property="og:url" content="https://lamis-alanazi.github.io/">
+<meta property="og:locale" content="ar_SA"><meta property="og:locale:alternate" content="en_US">
+<meta name="author" content="Lamis Al-Anazi">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lamis Al-Anazi",
+  "alternateName": "لميس العنزي",
+  "url": "https://lamis-alanazi.github.io/",
+  "image": "https://lamis-alanazi.github.io/assets/img/og.jpg",
+  "jobTitle": "Software Technology & Web Systems Development student",
+  "description": "Software Technology & Web Systems Development student in Riyadh focused on secure web development, cybersecurity and IoT. Creator of CodeShield and Khuta.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Digital Technical College for Girls, Riyadh" },
+  "knowsAbout": ["Web development", "Cybersecurity", "Secure coding", "OWASP Top 10", "JavaScript", "IoT", "ESP8266"],
+  "knowsLanguage": ["ar", "en"],
+  "sameAs": ["https://www.linkedin.com/in/lamis-alanazi", "https://github.com/lamis-alanazi"]
+}
+</script>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d0c15">
+<link rel="icon" type="image/svg+xml" href="assets/img/mark.svg?v=27">
+<link rel="apple-touch-icon" href="assets/img/la.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css">
-<noscript><style>.reveal,.intro{opacity:1;transform:none;animation:none}</style></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=30">
+<noscript><style>.rv{opacity:1;transform:none;filter:none;clip-path:none}.intro-screen{display:none}</style></noscript>
 </head>
 <body>
+<div class="intro-screen" id="intro" aria-hidden="true">
+  <svg viewBox="0 0 200 120"><text x="100" y="82" text-anchor="middle">LA</text></svg>
+  <span class="intro-line"></span>
+</div>
+<script>try{ if(sessionStorage.getItem("seen")) document.getElementById("intro").remove(); else sessionStorage.setItem("seen","1"); }catch(e){ document.getElementById("intro").remove(); }</script>
 
-<header class="nav">
+<header class="nav"><div class="progress" aria-hidden="true"></div>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/img/la.png" alt=""><span class="ltr">Lamis Al-Anazi</span></a>
-    <div class="nav-right">
-      <nav class="nav-links">
-        <a href="#about" data-en="About">نبذة</a>
-        <a href="#work" class="keep" data-en="Work">الأعمال</a>
-        <a href="#writing" data-en="Writing">المقالات</a>
-        <a href="#certificates" data-en="Certifications">الشهادات</a>
-        <a href="assets/Lamis-Al-Anazi-CV.pdf" target="_blank" rel="noopener" data-en="CV">السيرة الذاتية</a>
-        <a href="#contact" data-en="Contact">تواصل</a>
-      </nav>
-      <span class="status"><i></i><span data-en="Open to internships">متاحة للتدريب</span></span>
-      <button class="lang" id="langBtn" type="button">EN</button>
-    </div>
+    <a class="brand" href="#top"><img class="mark" src="assets/img/mark.svg?v=27" width="28" height="28" alt=""><span data-en="Lamis Al-Anazi">لميس العنزي</span></a>
+    <nav class="links"><span class="pill-ind" aria-hidden="true"></span>
+      <a href="#projects" data-en="Projects">المشاريع</a>
+      <a href="#skills" class="hide-s" data-en="Skills">المهارات</a>
+      <a href="#certificates" class="hide-s" data-en="Certifications">الشهادات</a>
+      <a href="#tools" class="hide-s" data-en="Tools">الأدوات</a>
+      <a href="#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <button class="lang" id="langBtn" type="button">English</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
   </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile menu">
+    <a href="#about" data-en="About">نبذة عني</a>
+    <a href="#projects" data-en="Projects">المشاريع</a>
+    <a href="#skills" data-en="Skills">المهارات</a>
+    <a href="#certificates" data-en="Certifications">الشهادات</a>
+    <a href="#tools" data-en="Tools">الأدوات</a>
+    <a href="#journey" data-en="Journey">المسيرة</a>
+    <a href="#contact" data-en="Contact">تواصل</a>
+  </nav>
 </header>
 
 <main id="top">
+
+  <!-- HERO -->
   <section class="hero">
-    <canvas id="lines" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <div>
-        <span class="eyebrow intro d1">Software engineer in the making</span>
-        <h1 class="intro d2" data-en="Lamis Al-Anazi">لميس العنزي</h1>
-        <div class="alt intro d3" data-en="لميس العنزي">Lamis Al-Anazi</div>
-        <hr class="rule intro d3">
-        <p class="lead intro d4" data-en="A Software Technology student in Riyadh, focused on <b>web development</b> and <b>cybersecurity</b>. I turn ideas into real products people can use, and I make sure they are secure from the very first line.">طالبة تقنية برمجيات في الرياض، أركّز على <b>تطوير الويب</b> و<b>الأمن السيبراني</b>. أحوّل الأفكار إلى منتجات حقيقية يستخدمها الناس، وأحرص على أن تكون آمنة من السطر الأول.</p>
-        <div class="meta intro d5">
-          <span data-en="Riyadh, Saudi Arabia">الرياض، المملكة العربية السعودية</span>
-          <span data-en="Software Technology &amp; Web Development">تقنية البرمجيات وتطوير الويب</span>
-        </div>
-        <div class="cta intro d6">
-          <a class="btn primary" href="#work"><span data-en="View my work">استعرض أعمالي</span> <span class="arr" data-en="→">←</span></a>
-          <a class="btn" href="assets/Lamis-Al-Anazi-CV.pdf" target="_blank" rel="noopener"><span class="dl">↓</span> <span data-en="Download CV">السيرة الذاتية</span></a>
-        </div>
+    <div class="sky" aria-hidden="true"></div>
+    <svg class="hero-circuit" viewBox="0 0 600 320" aria-hidden="true">
+      <g class="hc-lines" fill="none"><path d="M40 250 H150 L190 210 H280 L320 170 H420 L460 130 H560"/><path d="M190 210 V120 H260 L300 80 H400"/><path d="M420 170 V250 H520"/><path d="M300 80 V30 H360"/></g>
+      <g class="hc-pulse" fill="none"><path d="M40 250 H150 L190 210 H280 L320 170 H420 L460 130 H560"/><path class="b" d="M190 210 V120 H260 L300 80 H400"/><path class="c" d="M420 170 V250 H520"/></g>
+      <g class="hc-nodes"><circle cx="40" cy="250" r="4"/><circle cx="190" cy="210" r="5"/><circle cx="320" cy="170" r="4"/><circle cx="460" cy="130" r="5"/><circle cx="560" cy="130" r="4"/><circle cx="400" cy="80" r="5"/><circle cx="260" cy="120" r="3.5"/><circle cx="520" cy="250" r="4"/><circle cx="360" cy="30" r="3.5"/></g>
+    </svg>
+    <div class="wrap hero-in">
+      <a class="avail rv" href="#contact"><i></i><span data-en="Available for internship now">متاحة للتدريب الحين</span></a>
+      <span class="eyebrow rv">✦ <span class="sr" data-en="Software Technology &amp; Web Systems Development student">طالبة تقنية البرمجيات وتطوير أنظمة الويب</span><span class="typer" aria-hidden="true">طالبة تقنية البرمجيات وتطوير أنظمة الويب</span><span class="caret" aria-hidden="true"></span></span>
+      <h1 class="rv" data-en="Lamis Al-Anazi">لميس العنزي</h1>
+      <div class="alt rv" data-en="لميس العنزي">Lamis Al-Anazi</div>
+      <p class="statement rv" data-en="I build secure web tools that solve real problems, from finding vulnerabilities in code to protecting pilgrims' feet from hot ground.">أبني أدوات ويب آمنة تحل مشاكل حقيقية، من كشف ثغرات الكود إلى حماية أقدام الحجاج من حرارة الأرض.</p>
+      <div class="cta rv">
+        <a class="btn primary" href="#projects"><span data-en="Explore my projects">استكشف مشاريعي</span> <span aria-hidden="true">↓</span></a>
+        <a class="btn" href="https://www.linkedin.com/in/lamis-alanazi" target="_blank" rel="noopener"><span data-en="Connect on LinkedIn">تواصل معي على LinkedIn</span> <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="monogram intro d3" aria-hidden="true">
-        <svg class="rings" viewBox="0 0 200 200" fill="none" stroke="rgba(232,190,170,.2)" stroke-width=".45">
-          <circle cx="100" cy="100" r="57"/><circle cx="100" cy="100" r="65" stroke-dasharray="1 3"/><circle cx="100" cy="100" r="74" stroke-opacity=".7"/><circle cx="100" cy="100" r="84" stroke-opacity=".45" stroke-dasharray="40 6"/><circle cx="100" cy="100" r="95" stroke-opacity=".25"/>
-          <circle cx="174" cy="100" r="1.6" fill="#e2b9a6" stroke="none"/>
-        </svg>
-        <div class="disc"><span class="gold">LA</span></div>
+      <div class="hero-nums rv">
+        <div><b data-count="2">2</b><span data-en="live projects">مشروعين منشورة</span></div>
+        <div><b data-count="23">23</b><span data-en="security rules I wrote">قاعدة أمان كتبتها</span></div>
+        <div><b data-count="88/88">88/88</b><span data-en="vulnerable cases caught">حالة مصابة انكشفت</span></div>
+        <div><b data-count="2">2</b><span data-en="certificates">شهادات</span></div>
       </div>
     </div>
-    <div class="scroll-hint" data-en="Scroll">مرّر</div>
   </section>
 
+  <!-- ABOUT -->
   <section id="about">
-    <div class="wrap">
-      <div class="sec-head reveal"><span class="num gold">01</span><h2 data-en="About">نبذة عني</h2></div>
-      <div class="about">
-        <div class="reveal">
-          <p data-en="I study Software Technology and Web Development at the Digital Technical College for Girls in Riyadh. I believe good software isn't enough if it only works: it has to be secure, clear and genuinely useful to the people who rely on it.">أدرس تقنية البرمجيات وتطوير الويب في الكلية التقنية الرقمية للبنات بالرياض. وأؤمن بأن البرمجيات الجيدة لا يكفي أن تعمل؛ بل يجب أن تكون آمنة وواضحة ومفيدة فعلًا لمن يعتمد عليها.</p>
-          <p data-en="I learn by building. My first major project, CodeShield, taught me that security starts with a single line of code, and that being transparent about a tool's limits matters as much as the tool itself.">أتعلّم بالبناء. علّمني مشروعي الأول، كودشيلد، أن الأمان يبدأ من سطر كود واحد، وأن الشفافية في حدود الأداة لا تقل أهمية عن الأداة نفسها.</p>
-          <p data-en="I'm currently looking for <b>internship and training opportunities</b> where I can learn and add real value.">أبحث حاليًا عن <b>فرص تدريب</b> أتعلّم فيها وأضيف قيمة حقيقية.</p>
-          <blockquote class="quote" data-en="“Security isn't added later. It starts with the first line.”">«الأمان لا يُضاف لاحقًا؛ إنه يبدأ من السطر الأول.»</blockquote>
+    <div class="wrap about2">
+      <h2 class="rv"><span class="spark">✦</span> <span data-en="About me">نبذة عني</span></h2>
+      <div class="rv">
+        <p data-en="I'm Lamis Al-Anazi, a Software Technology &amp; Web Systems Development student at the Digital Technical College for Girls in Riyadh. I learn by building: I see a problem, build a solution for it, and keep testing until it works properly.">أنا لميس العنزي، طالبة تقنية البرمجيات وتطوير أنظمة الويب في الكلية التقنية الرقمية للبنات بالرياض. أتعلّم بالبناء: أشوف مشكلة، وأبني لها حل، وأجربه لين يشتغل صح.</p>
+        <p data-en="My main interests are web development and cybersecurity, and with Khuta I've started working with hardware and IoT. I'm looking for an <b>internship</b> where I can learn from a real team and add something real to it.">اهتمامي الأكبر في تطوير الويب والأمن السيبراني، ومع مشروع خُطى بديت أدخل عالم الأجهزة وإنترنت الأشياء. وأدوّر حاليًا على <b>فرصة تدريب</b> أتعلم فيها من فريق حقيقي، وأضيف له شي حقيقي.</p>
+        <div class="chips">
+          <span data-en="📍 Riyadh">📍 الرياض</span>
+          <span data-en="🎓 Software Technology &amp; Web Systems Development diploma">🎓 دبلوم تقنية البرمجيات وتطوير أنظمة الويب</span>
+          <span data-en="🛡️ Web · Cybersecurity · IoT">🛡️ الويب · الأمن السيبراني · إنترنت الأشياء</span>
+          <span class="ok" data-en="● Available for internship now">● متاحة للتدريب الحين</span>
         </div>
-        <dl class="card facts reveal">
-          <div><dt data-en="Studying">التخصص</dt><dd data-en="Diploma, Software Technology &amp; Web Development">دبلوم تقنية البرمجيات وتطوير الويب</dd></div>
-          <div><dt data-en="College">الكلية</dt><dd data-en="Digital Technical College for Girls, Riyadh">الكلية التقنية الرقمية للبنات، الرياض</dd></div>
-          <div><dt data-en="Focus">مجال الاهتمام</dt><dd data-en="Web development · Cybersecurity">تطوير الويب · الأمن السيبراني</dd></div>
-          <div><dt data-en="Languages">اللغات</dt><dd data-en="Arabic (native) · English">العربية (اللغة الأم) · الإنجليزية</dd></div>
-          <div><dt data-en="Status">الحالة</dt><dd data-en="Open to internships">متاحة لفرص التدريب</dd></div>
-        </dl>
+        <p class="learning"><span class="dot"></span><span data-en="<b>Learning now:</b> electronics with Arduino, so I can build Khuta's device with my own hands."><b>أتعلّم الحين:</b> الإلكترونيات مع Arduino، عشان أبني جهاز خُطى بيدي.</span></p>
+        <a class="textlink" href="assets/Lamis-Al-Anazi-CV.pdf" target="_blank" rel="noopener"><span data-en="Download my CV">حمّل سيرتي الذاتية</span> ↓</a>
       </div>
     </div>
   </section>
 
-  <section id="work">
+  <!-- PROJECTS -->
+  <section id="projects">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="num gold">02</span><h2 data-en="Selected work">أبرز الأعمال</h2></div>
-      <a class="card feature-project reveal" href="projects/codeshield.html">
-        <div class="shot"><img src="assets/img/codeshield-devices-v2.jpg" alt="CodeShield on a laptop and a phone" loading="lazy"></div>
-        <div class="body">
-          <span class="idx">01 · 2026</span>
-          <h3 data-en="CodeShield">كودشيلد <span class="ltr" style="color:var(--dim);font-weight:500">CodeShield</span></h3>
-          <p data-en="An Arabic-first web platform that finds security vulnerabilities in code, suggests a fix, then proves the fix actually closed the hole. Everything runs in the browser.">منصة ويب عربية تكتشف الثغرات الأمنية في الكود، وتقترح الإصلاح، ثم تثبت أن الإصلاح أغلق الثغرة فعلًا، وكل ذلك داخل المتصفح.</p>
-          <dl class="kv">
-            <dt data-en="Role">الدور</dt><dd data-en="Idea, design, development, testing">الفكرة، التصميم، التطوير، الاختبار</dd>
-            <dt data-en="Recognition">المشاركة</dt><dd data-en="Passed the first screening at STIEX 2026">اجتاز الفرز الأول في المعرض السعودي للاختراع والابتكار التقني 2026</dd>
-          </dl>
-          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Secure Coding</span><span class="tag">OWASP</span><span class="tag">NCA ECC</span></div>
-          <span class="more"><span data-en="Read the case study">اقرأ تفاصيل المشروع</span> <span class="arr" data-en="→">←</span></span>
+      <div class="head rv">
+        <span class="kicker" data-en="Projects">المشاريع</span>
+        <h2 data-en="Two projects, two real problems">مشروعين، ومشكلتين حقيقيتين</h2>
+        <p data-en="I built both from the idea to something you can try. Each one starts with the problem, then what I built and how.">بنيتهم من الفكرة لين صاروا شي تقدر تجربه. كل مشروع يبدأ بالمشكلة، وبعدها وش بنيت وكيف.</p>
+      </div>
+      <div class="board rv" aria-label="Map of my work">
+        <span class="board-lbl" data-en="My work as a circuit of stars · pick a star to jump to it">أعمالي كدائرة من نجوم · اضغط أي نجمة وتوديك لها</span>
+        <svg viewBox="-70 0 1140 230" class="board-svg" role="img">
+          <defs>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <g class="board-stars" aria-hidden="true"><path class="tw" style="animation-delay:-0.0s" transform="translate(60 30) scale(0.45)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-0.7s" transform="translate(300 200) scale(0.35)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-1.4s" transform="translate(380 22) scale(0.4)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-2.1s" transform="translate(620 210) scale(0.35)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-2.8s" transform="translate(700 24) scale(0.45)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-3.5s" transform="translate(960 120) scale(0.4)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-4.2s" transform="translate(-40 120) scale(0.35)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-4.9s" transform="translate(1010 30) scale(0.3)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-5.6s" transform="translate(250 115) scale(0.3)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-6.3s" transform="translate(750 115) scale(0.3)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/></g>
+          <g class="traces" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M440 95 H360 L330 65 H210"/><path d="M440 135 H360 L330 165 H210"/>
+            <path d="M560 95 H640 L670 65 H790"/><path d="M560 135 H640 L670 165 H790"/>
+          </g>
+          <g class="pulses" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path class="cs" d="M440 95 H360 L330 65 H210"/><path class="kh" d="M440 135 H360 L330 165 H210"/>
+            <path class="ce" d="M560 95 H640 L670 65 H790"/><path class="ce d2" d="M560 135 H640 L670 165 H790"/>
+          </g>
+          <g class="chip">
+            <g class="pins"><path d="M462 70v-12M482 70v-12M502 70v-12M522 70v-12M542 70v-12M462 160v12M482 160v12M502 160v12M522 160v12M542 160v12"/></g>
+            <rect x="440" y="70" width="120" height="90" rx="12"/>
+            <text x="500" y="122" class="chip-t">LA</text>
+          </g>
+          <a href="#p-codeshield" class="node cs"><g transform="translate(200 65)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="180" y="70" text-anchor="end" data-en="CodeShield">كودشيلد</text></a>
+          <a href="#p-khuta" class="node kh"><g transform="translate(200 165)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="180" y="170" text-anchor="end" data-en="Khuta">خُطى</text></a>
+          <a href="#certificates" class="node ce"><g transform="translate(800 65)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="820" y="70" text-anchor="start">IT Essentials 8</text></a>
+          <a href="#certificates" class="node ce"><g transform="translate(800 165)"><path class="star" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z" filter="url(#glow)"/></g><text x="820" y="170" text-anchor="start" data-en="Cybersecurity intro">مقدمة الأمن السيبراني</text></a>
+        </svg>
+      </div>
+
+      <!-- CodeShield -->
+      <article class="project card rv" id="p-codeshield">
+        <div class="p-head">
+          <span class="meta ltr">01 · SEP 2026 – NOW · SOLO</span>
+          <h3><span data-en="CodeShield">كودشيلد</span> <span class="sub ltr">CodeShield</span></h3>
+          <p class="tagline" data-en="Find it. Fix it. Prove the fix.">اكتشفها. أصلحها. أثبت الإصلاح.</p>
         </div>
-      </a>
-      <a class="card feature-project second reveal" href="projects/khuta.html">
-        <div class="shot"><img src="assets/img/khuta-card.jpg" alt="Khuta post sign: 70°, do not walk barefoot" loading="lazy"></div>
-        <div class="body">
-          <span class="idx">02 · 2026</span>
-          <h3 data-en="Khuta">خُطى <span class="ltr" style="color:var(--dim);font-weight:500">Khuta</span></h3>
-          <p data-en="A small post that measures the ground temperature under pilgrims' feet without contact, warns them with a language-free sign, and gives organizers a heat map of the walkways. A prototype in progress.">عمود صغير يقيس حرارة الأرض تحت أقدام الحجاج دون لمس، وينبّههم برمز يفهمه الجميع دون لغة، ويرسم للمنظّمين خريطة حرارية للممرات. نموذج أولي قيد التطوير.</p>
-          <dl class="kv">
-            <dt data-en="Role">الدور</dt><dd data-en="Idea, web app, ESP8266 firmware, 3D-printed enclosure">الفكرة، الموقع، برمجة الجهاز (ESP8266)، تصميم العلبة ثلاثية الأبعاد</dd>
-            <dt data-en="Status">الحالة</dt><dd data-en="Prototype: the site is live, the device is being built">نموذج أولي: الموقع يعمل، والجهاز قيد البناء</dd>
-          </dl>
-          <div class="tags"><span class="tag">ESP8266</span><span class="tag">IoT</span><span class="tag">JavaScript</span><span class="tag">3D Printing</span></div>
-          <span class="more"><span data-en="Read the case study">اقرأ تفاصيل المشروع</span> <span class="arr" data-en="→">←</span></span>
+        <div class="p-grid">
+          <div class="gallery" data-gallery>
+            <div class="frame art-frame">
+              <div class="art cs-art" aria-label="Drawing: a shield scans lines of code, finds one vulnerable line and proves its fix">
+                <svg viewBox="0 0 640 400">
+                  <defs>
+                    <clipPath id="shieldClip"><path d="M320 40 L470 90 V200 C470 290 400 345 320 372 C240 345 170 290 170 200 V90 Z"/></clipPath>
+                    <linearGradient id="beamG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3b0" stop-opacity="0"/><stop offset=".85" stop-color="#8fd3b0" stop-opacity=".35"/><stop offset="1" stop-color="#bff5d8" stop-opacity=".9"/></linearGradient>
+                    <radialGradient id="csGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8fd3b0" stop-opacity=".28"/><stop offset="1" stop-color="#8fd3b0" stop-opacity="0"/></radialGradient>
+                  </defs>
+                  <circle cx="320" cy="205" r="210" fill="url(#csGlow)"/>
+                  <g class="orbit"><circle cx="320" cy="205" r="185" fill="none" stroke="rgba(143,211,176,.18)" stroke-dasharray="2 8"/></g>
+                  <path class="shield" d="M320 40 L470 90 V200 C470 290 400 345 320 372 C240 345 170 290 170 200 V90 Z"/>
+                  <g clip-path="url(#shieldClip)">
+                    <g class="lines">
+                      <rect x="215" y="118" width="150" height="10" rx="5"/><rect x="215" y="146" width="200" height="10" rx="5"/>
+                      <rect x="235" y="174" width="120" height="10" rx="5"/><rect class="vuln" x="235" y="202" width="175" height="10" rx="5"/>
+                      <rect x="215" y="230" width="90" height="10" rx="5"/><rect x="235" y="258" width="140" height="10" rx="5"/>
+                      <rect x="250" y="286" width="80" height="10" rx="5"/>
+                    </g>
+                    <rect class="beam" x="160" y="0" width="320" height="70" fill="url(#beamG)"/>
+                  </g>
+                  <g class="tagv"><rect x="430" y="182" width="118" height="34" rx="17"/><text x="489" y="204">CWE-79</text></g>
+                  <g class="tagok"><circle cx="420" cy="318" r="30"/><path d="M406 318 l10 10 l19 -21"/></g>
+                  <g class="chips"><text x="96" y="120">OWASP</text><text x="70" y="290">NCA ECC</text><text x="540" y="110">CWE</text></g>
+                </svg>
+              </div>
+              <div class="art demo hide" data-name="demo" aria-label="A small live version of CodeShield's scanner">
+                <div class="demo-top"><span class="dots"><i></i><i></i><i></i></span><span class="ltr">demo.js</span><span class="demo-state" id="dState" data-en="Ready">جاهز</span></div>
+                <div class="demo-code ltr" id="dCode"><div class="demo-beam"></div></div>
+                <div class="demo-out" id="dOut" aria-live="polite"></div>
+                <div class="demo-btns">
+                  <button type="button" class="btn primary sm" id="dScan"><span data-en="Scan">افحص</span></button>
+                  <button type="button" class="btn sm" id="dFix" disabled><span data-en="Fix">أصلح</span></button>
+                  <button type="button" class="btn sm" id="dReset"><span data-en="Start over">من جديد</span></button>
+                </div>
+                <span class="demo-note" data-en="Mini version: 3 rules out of CodeShield's 23">نسخة مصغّرة: ٣ قواعد فقط من ٢٣ في كودشيلد</span>
+              </div>
+              <img class="main hide" src="assets/img/codeshield-scanner-v2.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Scan results with the NCA alignment panel">
+            </div>
+            <div class="tabs">
+              <button type="button" class="on" data-art="" data-en="✦ How it works">✦ كيف يشتغل</button>
+              <button type="button" class="try" data-art="demo" data-en="⚡ Try a scan">⚡ جرّب الفحص</button>
+              <button type="button" data-src="assets/img/codeshield-scanner-v2.jpg" data-alt="Scan results with the NCA alignment panel" data-en="Scan results">نتائج الفحص</button>
+              <button type="button" data-src="assets/img/codeshield-detail-v2.jpg" data-alt="One finding in detail: risk, attack, NCA control and fix" data-en="A finding">تفاصيل ثغرة</button>
+              <button type="button" data-src="assets/img/codeshield-devices-v2.jpg" data-alt="The live scanner on a laptop and a phone" data-en="Devices">على الأجهزة</button>
+              <button type="button" data-src="assets/img/codeshield-hero-v2.jpg" data-alt="CodeShield home" data-en="Home">الواجهة</button>
+            </div>
+          </div>
+          <div class="p-text">
+            <div class="problem"><span class="lbl" data-en="The problem">المشكلة</span>
+              <p data-en="Most security holes start with one small line that a beginner doesn't notice. Scanning tools point at it, but they're mostly English-only and leave you guessing: did the fix actually work?">أغلب الثغرات تبدأ من سطر صغير ما ينتبه له المبرمج المبتدئ. وأدوات الفحص تأشر عليه، بس أغلبها بالإنجليزي، وتخليك تخمّن: هل الإصلاح نجح فعلًا؟</p></div>
+            <span class="lbl" data-en="What I built">وش بنيت</span>
+            <p data-en="An Arabic-first web platform that scans code inside the browser, explains each vulnerability in Arabic, suggests a ready fix, then proves the fix closed the hole.">منصة ويب عربية تفحص الكود داخل المتصفح، وتشرح كل ثغرة بالعربي، وتقترح إصلاح جاهز، وبعدين تثبت إن الإصلاح سكّر الثغرة فعلًا.</p>
+            <ol class="flow">
+              <li data-en="Paste code">تلصق الكود</li>
+              <li data-en="Vulnerability + Arabic explanation">الثغرة وشرحها بالعربي</li>
+              <li data-en="Ready fix">إصلاح جاهز</li>
+              <li data-en="Proof Lab confirms">مختبر الإثبات يتأكد</li>
+            </ol>
+          </div>
         </div>
-      </a>
+        <div class="stats">
+          <div><b data-count="23">23</b><span data-en="security rules">قاعدة أمنية</span></div>
+          <div><b data-count="22">22</b><span data-en="CWE categories">تصنيف CWE</span></div>
+          <div><b data-count="88/88">88/88</b><span data-en="vulnerable cases caught">حالة مصابة انكشفت</span></div>
+          <div><b data-count="0/67">0/67</b><span data-en="false alarms on clean cases">إنذار خاطئ على السليمة</span></div>
+        </div>
+        <p class="honest" data-en="To be clear: these numbers come from CodeShield's own 155-case test set, written alongside the rules. It's a regression check, not an independent benchmark.">للوضوح: هذي الأرقام من مجموعة اختبار داخلية فيها 155 حالة كتبتها مع القواعد. هي فحص داخلي، مو مقياس مستقل.</p>
+        <details class="more">
+          <summary><span data-en="What I did, in detail">وش سويت بالتفصيل</span></summary>
+          <ul class="did">
+            <li data-en="<b>The idea:</b> I noticed the gap and chose the audience: Arab students and beginner developers."><b>الفكرة:</b> لاحظت الفجوة، وحددت الفئة: الطلاب والمبرمجين المبتدئين العرب.</li>
+            <li data-en="<b>The scanner:</b> 23 rules linked to CWE and the OWASP Top 10, with a tracker that follows user input across functions and files."><b>الفاحص:</b> 23 قاعدة مربوطة بتصنيفات CWE وقائمة OWASP Top 10، ومتتبّع يلاحق مدخلات المستخدم بين الدوال والملفات.</li>
+            <li data-en="<b>Proof Lab:</b> every fix is scanned twice. The vulnerability has to appear on the original line and disappear from the fixed one."><b>مختبر الإثبات:</b> كل إصلاح ينفحص مرتين: لازم الثغرة تطلع في السطر الأصلي، وتختفي من السطر المصلَّح.</li>
+            <li data-en="<b>National controls:</b> each finding links to the NCA Essential Cybersecurity Controls (ECC-2:2024), as guidance, not a compliance certificate."><b>الضوابط الوطنية:</b> ربطت كل نتيجة بالضوابط الأساسية للأمن السيبراني من الهيئة الوطنية (ECC-2:2024)، كإرشاد مو شهادة امتثال.</li>
+            <li data-en="<b>Privacy:</b> everything runs in the browser, results are saved locally, and it works offline."><b>الخصوصية:</b> كل شي يشتغل داخل المتصفح، والنتائج تنحفظ عندك، ويشتغل حتى بدون إنترنت.</li>
+            <li data-en="<b>Testing:</b> I wrote the test set, tried the tool on a real project (PyGoat, 150 files), and fixed the 3 false alarms it raised."><b>الاختبار:</b> كتبت مجموعة الاختبار، وجربت الأداة على مشروع حقيقي (PyGoat، 150 ملف)، وصلحت 3 إنذارات خاطئة طلعت.</li>
+            <li data-en="<b>Build:</b> HTML, CSS and JavaScript, with help from AI coding tools."><b>البناء:</b> HTML وCSS وJavaScript، واستعنت بأدوات الذكاء الاصطناعي في البرمجة.</li>
+          </ul>
+        </details>
+        <div class="p-foot">
+          <div class="tags"><span>JavaScript</span><span>IndexedDB</span><span>Service Worker</span><span>OWASP</span><span>CWE</span><span>NCA ECC</span></div>
+          <div class="p-links">
+            <a class="btn primary sm" href="https://codeshield-sa.netlify.app" target="_blank" rel="noopener"><span data-en="Try it">جرّب المنصة</span> ↗</a>
+            <a class="btn sm" href="projects/codeshield.html"><span data-en="Case study">تفاصيل المشروع</span></a>
+            <a class="btn sm" href="https://github.com/codeshield-app/codeshield-app.github.io" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Khuta -->
+      <article class="project card rv" id="p-khuta">
+        <div class="p-head">
+          <span class="meta ltr">02 · DEC 2026 · SOLO · PROTOTYPE</span>
+          <h3><span data-en="Khuta">خُطى</span> <span class="sub ltr">Khuta</span></h3>
+          <p class="tagline" data-en="A smart post that warns pilgrims about the ground's heat.">عمود ذكي ينبّه الحاج من حرارة الأرض.</p>
+        </div>
+        <div class="p-grid">
+          <div class="gallery" data-gallery>
+            <div class="frame art-frame">
+              <div class="art kh-art" aria-label="Interactive drawing: move the time of day and watch the walkway heat up and the Khuta post change its warning">
+                <svg viewBox="0 0 640 400">
+                  <defs>
+                    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop id="sky1" offset="0" stop-color="#1b2a4a"/><stop id="sky2" offset="1" stop-color="#e9a86b"/></linearGradient>
+                    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop id="road1" offset="0" stop-color="#b98d62"/><stop id="road2" offset="1" stop-color="#d9a574"/></linearGradient>
+                    <radialGradient id="sunG"><stop offset="0" stop-color="#fff6d8"/><stop offset=".45" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+                    <radialGradient id="lampG"><stop id="lamp1" offset="0" stop-color="#ff6b5b" stop-opacity=".9"/><stop offset="1" stop-color="#ff6b5b" stop-opacity="0"/></radialGradient>
+                  </defs>
+                  <rect width="640" height="400" fill="url(#sky)"/>
+                  <circle id="sun" cx="320" cy="60" r="70" fill="url(#sunG)"/>
+                  <path d="M0 215 L70 170 L120 190 L190 140 L250 185 L330 160 L400 190 L470 150 L540 180 L640 160 V240 H0Z" fill="#7a5a49" opacity=".55"/>
+                  <g class="tents" fill="#f4efe6">
+                    <path d="M20 232 l18-22 18 22z M62 232 l18-22 18 22z M104 232 l18-22 18 22z M146 232 l18-22 18 22z M188 232 l18-22 18 22z M400 232 l18-22 18 22z M442 232 l18-22 18 22z M484 232 l18-22 18 22z M526 232 l18-22 18 22z M568 232 l18-22 18 22z M610 232 l18-22 18 22z"/>
+                  </g>
+                  <rect y="232" width="640" height="168" fill="#a57f5a"/>
+                  <path id="walk" d="M270 232 H370 L560 400 H80 Z" fill="url(#road)"/>
+                  <g id="shimmer" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0">
+                    <path d="M220 330 q10 -8 20 0 t20 0"/><path d="M330 300 q10 -8 20 0 t20 0"/><path d="M290 360 q10 -8 20 0 t20 0"/><path d="M380 345 q10 -8 20 0 t20 0"/>
+                  </g>
+                  <g class="pilgrims" fill="#fbf8f2">
+                    <g class="pg p1"><circle cx="0" cy="-30" r="6"/><path d="M-8 -22 h16 l3 30 h-22z"/></g>
+                    <g class="pg p2"><circle cx="0" cy="-30" r="6"/><path d="M-8 -22 h16 l3 30 h-22z"/></g>
+                    <g class="pg p3"><circle cx="0" cy="-30" r="6"/><path d="M-8 -22 h16 l3 30 h-22z"/></g>
+                  </g>
+                  <g class="post" transform="translate(520 210)">
+                    <circle cx="40" cy="38" r="60" fill="url(#lampG)" id="lampHalo"/>
+                    <rect x="34" y="70" width="12" height="120" rx="3" fill="#ece6dc"/>
+                    <path d="M8 90 V30 Q8 0 40 0 Q72 0 72 30 V90 Z" fill="#f4efe6" stroke="#d8cfc2"/>
+                    <path d="M18 82 V34 Q18 12 40 12 Q62 12 62 34 V82 Z" fill="#1b1a22"/>
+                    <circle id="lamp" cx="40" cy="38" r="14" fill="#ff6b5b"/>
+                    <g id="foot" fill="#1b1a22"><ellipse cx="40" cy="40" rx="5" ry="8"/><circle cx="36" cy="29" r="1.8"/><circle cx="40" cy="28" r="1.8"/><circle cx="44" cy="29" r="1.8"/></g>
+                    <path id="slash" d="M30 28 L50 50" stroke="#1b1a22" stroke-width="3" stroke-linecap="round"/>
+                    <text id="reading" x="40" y="72" text-anchor="middle">70°</text>
+                  </g>
+                  <g class="tip" transform="translate(28 28)"><rect width="190" height="58" rx="14"/><text id="tipT" x="16" y="25">13:00</text><text id="tipS" x="16" y="45" data-en="Don't walk barefoot">لا تمشِ حافي</text></g>
+                </svg>
+                <label class="time"><span data-en="Move the time of day">حرّك وقت اليوم</span>
+                  <input type="range" id="hour" min="6" max="18" step="0.25" value="13" aria-label="Time of day">
+                </label>
+                <span class="note" data-en="Illustrative numbers until real measurements are in">أرقام توضيحية لين يكتمل القياس الحقيقي</span>
+              </div>
+              <img class="main hide" src="assets/img/khuta-map.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="The walkway heat map at 1 pm">
+            </div>
+            <div class="tabs">
+              <button type="button" class="on" data-art="" data-en="✦ Try it">✦ جرّبها</button>
+              <button type="button" data-src="assets/img/khuta-map.jpg" data-alt="The walkway heat map at 1 pm" data-en="Heat map">الخريطة</button>
+              <button type="button" data-src="assets/img/khuta-card.jpg" data-alt="Khuta post: 70°, do not walk barefoot" data-en="Device">الجهاز</button>
+              <button type="button" data-src="assets/img/khuta-sign.jpg" data-alt="The three language-free signs on the post" data-en="Signs">الرموز</button>
+              <button type="button" data-src="assets/img/khuta-post.jpg" data-alt="Drawing of the post designed for 3D printing" data-en="3D design">التصميم</button>
+            </div>
+          </div>
+          <div class="p-text">
+            <div class="problem"><span class="lbl" data-en="The problem">المشكلة</span>
+              <p data-en="In the Hajj summer, walkway surfaces can reach about 70°C, and 60°C is enough to burn the skin in seconds. But pilgrims can't see the ground's heat, what's shown is usually the air temperature, and written warnings don't reach every language.">في صيف المشاعر ممكن توصل حرارة أرض الممرات لـ 70 درجة تقريبًا، و60 درجة تكفي تحرق الجلد في ثواني. بس الحاج ما يشوف حرارة الأرض، واللي ينعرض له عادة حرارة الجو، والتحذير المكتوب ما يفهمه كل الحجاج.</p></div>
+            <span class="lbl" data-en="What I built">وش بنيت</span>
+            <p data-en="A small post beside the walkway that reads the ground temperature without touching it, and shows a colour and a foot sign anyone understands, plus an organizers' dashboard with a heat map of the walkway.">عمود صغير جنب الممر يقيس حرارة الأرض بدون لمس، ويعرض لون ورمز قدم يفهمه أي أحد، ومعه لوحة للمنظّمين فيها خريطة حرارية للممر.</p>
+            <div class="states">
+              <span class="g"><b data-en="Safe">آمن</b><small data-en="under 45°">أقل من 45°</small></span>
+              <span class="y"><b data-en="Sandals only">بالنعال فقط</b><small>45° – 60°</small></span>
+              <span class="r"><b data-en="Don't walk barefoot">لا تمشِ حافي</b><small data-en="60° and up">60° وأكثر</small></span>
+            </div>
+          </div>
+        </div>
+        <ol class="flow wide">
+          <li data-en="<b>Measures</b> with an infrared sensor, no contact"><b>يقيس</b> بحساس أشعة تحت حمراء بدون لمس</li>
+          <li data-en="<b>Decides</b> on a NodeMCU against two safety limits"><b>يقرر</b> على NodeMCU بحدّين للسلامة</li>
+          <li data-en="<b>Warns</b> with a colour, a foot sign and a buzzer"><b>ينبّه</b> بلون ورمز قدم وصفارة</li>
+          <li data-en="<b>Maps</b> the reading over Wi-Fi for organizers"><b>يرسم</b> القراءة بالواي فاي للمنظّمين</li>
+        </ol>
+        <div class="track">
+          <div class="track-head"><span class="lbl" data-en="Where Khuta is now">خُطى: وين وصلت؟</span><small data-en="Updated Dec 2026">آخر تحديث: ديسمبر 2026</small></div>
+          <ol class="steps">
+            <li class="done"><b data-en="Idea &amp; research">الفكرة والبحث</b></li>
+            <li class="done"><b data-en="Website &amp; dashboard">الموقع ولوحة المنظّم</b></li>
+            <li class="done"><b data-en="Device firmware">برنامج الجهاز</b></li>
+            <li class="done"><b data-en="Enclosure design">تصميم العلبة</b></li>
+            <li class="now"><b data-en="Getting the parts">تجميع القطع</b><small data-en="now">الحين</small></li>
+            <li><b data-en="Assembly &amp; indoor test">التركيب والتجربة</b></li>
+            <li><b data-en="Test on real asphalt">التجربة على الأسفلت</b></li>
+          </ol>
+        </div>
+        <details class="more">
+          <summary><span data-en="What I did, in detail">وش سويت بالتفصيل</span></summary>
+          <ul class="did">
+            <li data-en="<b>The website and dashboard:</b> a walkway heat map where you move the time of day and see the hottest spots. The numbers are illustrative until the real measurements are in."><b>الموقع ولوحة المنظّم:</b> خريطة حرارية للممر، تحرك الوقت وتشوف أحر النقاط. الأرقام حاليًا توضيحية لين يكتمل القياس الحقيقي.</li>
+            <li data-en="<b>The firmware:</b> written for the ESP8266 (NodeMCU) in Arduino IDE. It reads the sensor, shows the state on the screen and lights, and sends the reading."><b>برنامج الجهاز:</b> كتبته لـ ESP8266 (NodeMCU) بـ Arduino IDE: يقرأ الحساس، ويعرض الحالة على الشاشة واللمبات، ويرسل القراءة.</li>
+            <li data-en="<b>The enclosure:</b> designed in OpenSCAD for 3D printing, with a mihrab-arch front, in white PETG that handles heat better."><b>العلبة:</b> صممتها بـ OpenSCAD للطباعة ثلاثية الأبعاد، بواجهة على شكل قوس محراب، وخامة PETG بيضاء تتحمل الحرارة أكثر.</li>
+            <li data-en="<b>Next step:</b> assemble the parts, test indoors and then on real asphalt, and compare the readings with a handheld infrared thermometer."><b>الخطوة الجاية:</b> أركّب القطع، وأجرب الجهاز داخل وبعدين على إسفلت حقيقي، وأقارن قراءاته بجهاز قياس يدوي.</li>
+            <li data-en="<b>Build:</b> HTML, CSS, JavaScript and Arduino C++, with help from AI coding tools."><b>البناء:</b> HTML وCSS وJavaScript وArduino C++، واستعنت بأدوات الذكاء الاصطناعي في البرمجة.</li>
+          </ul>
+        </details>
+        <div class="p-foot">
+          <div class="tags"><span>ESP8266</span><span>MLX90614</span><span>Arduino IDE</span><span>OpenSCAD</span><span>JavaScript</span><span>IoT</span></div>
+          <div class="p-links">
+            <a class="btn primary sm" href="https://khuta-app-sa.netlify.app" target="_blank" rel="noopener"><span data-en="Try the dashboard">جرّب لوحة المنظّم</span> ↗</a>
+            <a class="btn sm" href="projects/khuta.html"><span data-en="Case study">تفاصيل المشروع</span></a>
+            <a class="btn sm" href="https://github.com/lamis-alanazi/khuta" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="writing">
-    <div class="wrap">
-      <div class="sec-head reveal"><span class="num gold">03</span><h2 data-en="Vulnerability of the Week">ثغرة الأسبوع</h2>
-        <p data-en="A weekly LinkedIn series where I explain one common web vulnerability simply: the vulnerable code, the safer version, and why it matters. Each month has its own theme, and together they follow one story: building a secure app.">سلسلة أسبوعية على لينكدإن أشرح فيها ثغرة ويب شائعة بأسلوب مبسّط: الكود المصاب، والبديل الآمن، وسبب أهميته. ولكل شهر محور خاص، وتروي المحاور معًا قصة واحدة: رحلة بناء تطبيق آمن.</p></div>
-      <div class="theme-head reveal"><span class="theme-ico" aria-hidden="true">🌐</span><div><span class="theme-when" data-en="Nov – Dec 2026 · Part 1">نوفمبر – ديسمبر ٢٠٢٦ · الجزء الأول</span><h3 data-en="Never trust the browser">لا تثق بالمتصفح</h3></div></div>
-      <div class="series">
-        <a class="card post reveal" data-date="2026-11-25" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-01.jpg" alt="XSS through innerHTML" loading="lazy"></div>
-          <div class="txt"><span class="no">#01</span><h3 data-en="XSS through innerHTML">XSS عبر innerHTML</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-        <a class="card post reveal" data-date="2026-12-02" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-02.jpg" alt="Hard-coded secrets" loading="lazy"></div>
-          <div class="txt"><span class="no">#02</span><h3 data-en="Hard-coded secrets">الأسرار المكتوبة داخل الكود</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-        <a class="card post reveal" data-date="2026-12-16" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-03.jpg" alt="SQL Injection" loading="lazy"></div>
-          <div class="txt"><span class="no">#03</span><h3 data-en="SQL Injection">حقن SQL</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-        <a class="card post reveal" data-date="2026-12-23" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-04.jpg" alt="Trusting the browser" loading="lazy"></div>
-          <div class="txt"><span class="no">#04</span><h3 data-en="Trusting the browser">الثقة في المتصفح</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-      </div>
-      <div class="theme-head amber reveal"><span class="theme-ico" aria-hidden="true">🔑</span><div><span class="theme-when" data-en="January 2027 · Part 2">يناير ٢٠٢٧ · الجزء الثاني</span><h3 data-en="The Login Journey">رحلة تسجيل الدخول</h3><p data-en="Following one user, Najd, from sign-up to login, one step each week.">نرافق مستخدمة اسمها «نجد» من التسجيل حتى الدخول، خطوة كل أسبوع.</p></div></div>
-      <div class="series amber">
-        <a class="card post reveal" data-date="2027-01-06" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-05.jpg" alt="The Login Journey 1/4: password hashing" loading="lazy"></div>
-          <div class="txt"><span class="no">#05 · 1/4</span><h3 data-en="Sign up: storing passwords safely">التسجيل: حفظ كلمة المرور بأمان</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-        <a class="card post reveal" data-date="2027-01-13" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-06.jpg" alt="The Login Journey 2/4: reset token randomness" loading="lazy"></div>
-          <div class="txt"><span class="no">#06 · 2/4</span><h3 data-en="Forgot password: an unguessable reset link">نسيت كلمة المرور: رابط استعادة لا يُخمَّن</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-        <a class="card post reveal" data-date="2027-01-20" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-07.jpg" alt="The Login Journey 3/4: login rate limiting" loading="lazy"></div>
-          <div class="txt"><span class="no">#07 · 3/4</span><h3 data-en="Log in: limiting login attempts">تسجيل الدخول: تحديد عدد المحاولات</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-        <a class="card post reveal" data-date="2027-01-27" data-href="https://www.linkedin.com/in/lamis-alanazi/recent-activity/all/" target="_blank" rel="noopener">
-          <div class="img"><img src="assets/img/vuln-08.jpg" alt="The Login Journey 4/4: open redirect" loading="lazy"></div>
-          <div class="txt"><span class="no">#08 · 4/4</span><h3 data-en="After login: safe redirects">بعد الدخول: تحويل آمن</h3><span class="when"></span><span class="pill"></span></div>
-        </a>
-      </div>
-      <p class="theme-next reveal"><span data-en="Next · February 2027">التالي · فبراير ٢٠٢٧</span> <b data-en="🗂️ Files &amp; Servers">🗂️ الملفات والخوادم</b></p>
-    </div>
-  </section>
-
+  <!-- CAPABILITIES -->
   <section id="skills">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="num gold">04</span><h2 data-en="Skills">المهارات</h2></div>
-      <div class="skills">
-        <div class="card skill reveal"><h3 data-en="Web">الويب</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li data-en="Responsive design">التصميم المتجاوب</li></ul></div>
-        <div class="card skill reveal"><h3 data-en="Security">الأمن</h3><ul><li data-en="Secure coding">البرمجة الآمنة</li><li>OWASP Top 10</li><li data-en="Cybersecurity fundamentals">أساسيات الأمن السيبراني</li></ul></div>
-        <div class="card skill reveal"><h3 data-en="Tools">الأدوات</h3><ul><li>Git &amp; GitHub</li><li>Netlify</li><li data-en="AI-assisted development">التطوير بمساعدة الذكاء الاصطناعي</li></ul></div>
-        <div class="card skill reveal"><h3 data-en="Strengths">نقاط القوة</h3><ul><li data-en="Explaining technical ideas simply">تبسيط المفاهيم التقنية</li><li data-en="Arabic &amp; English">العربية والإنجليزية</li><li data-en="Writing &amp; presenting">الكتابة والعرض</li></ul></div>
+      <div class="head rv">
+        <span class="kicker" data-en="What I can do">وش أقدر أسوي</span>
+        <h2 data-en="Skills that came from real work">مهارات طلعت من شغل حقيقي</h2>
+        <p data-en="Each skill here comes from one of my projects, not just a course.">كل مهارة هنا جاية من مشروع اشتغلت عليه، مو من كورس بس.</p>
+      </div>
+      <div class="caps">
+        <div class="card cap rv"><span class="cap-n ltr">01</span><span class="cap-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path pathLength="1" d="M9.5 10.5L8 12l1.5 1.5M14.5 10.5L16 12l-1.5 1.5"/></svg></span><h3 data-en="Secure web development">تطوير ويب آمن</h3><p data-en="I build web interfaces with HTML, CSS and JavaScript, and think about security from the first line.">أبني واجهات ويب بـ HTML وCSS وJavaScript، وأفكر بالأمان من أول سطر.</p><span class="cap-from"><span data-en="From: CodeShield">من مشروع: كودشيلد</span></span></div>
+        <div class="card cap rv"><span class="cap-n ltr">02</span><span class="cap-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="11" cy="11" r="6"/><path pathLength="1" d="M20 20l-4.5-4.5"/><path pathLength="1" d="M9 11h4"/></svg></span><h3 data-en="Finding vulnerabilities">كشف الثغرات</h3><p data-en="I know the common web vulnerabilities (OWASP Top 10), how they are found, and how to fix them.">أعرف ثغرات الويب الشائعة (OWASP Top 10)، وكيف تنكشف، وكيف تنصلح.</p><span class="cap-from"><span data-en="From: CodeShield">من مشروع: كودشيلد</span></span></div>
+        <div class="card cap rv"><span class="cap-n ltr">03</span><span class="cap-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="6" y="6" width="12" height="12" rx="2"/><path pathLength="1" d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/><circle pathLength="1" cx="12" cy="12" r="2"/></svg></span><h3 data-en="IoT prototypes">نماذج إنترنت الأشياء</h3><p data-en="I'm building a prototype that connects a heat sensor to a NodeMCU board and sends its readings to the web.">أبني نموذج أولي يربط حساس حرارة بلوحة NodeMCU، ويرسل القراءة للويب.</p><span class="cap-from"><span data-en="From: Khuta">من مشروع: خُطى</span></span></div>
+        <div class="card cap rv"><span class="cap-n ltr">04</span><span class="cap-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M4 5h16v11H9l-5 4z"/><path pathLength="1" d="M8 9h8M8 12h5"/></svg></span><h3 data-en="Explaining tech in Arabic">تبسيط التقنية بالعربي</h3><p data-en="I explain technical ideas in plain language, like the Arabic explanation for every vulnerability in CodeShield.">أشرح المفاهيم التقنية بلغة بسيطة، مثل شرح كل ثغرة بالعربي في كودشيلد.</p><span class="cap-from"><span data-en="From: CodeShield">من مشروع: كودشيلد</span></span></div>
       </div>
     </div>
   </section>
 
+  <!-- CERTIFICATES -->
   <section id="certificates">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="num gold">05</span><h2 data-en="Certifications">الشهادات</h2></div>
+      <div class="head rv">
+        <span class="kicker" data-en="Certifications">الشهادات</span>
+        <h2 data-en="What I've completed">اللي أنهيته</h2>
+      </div>
       <div class="certs">
-        <article class="card cert reveal">
-          <div class="seal" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="24" cy="20" r="12"/><circle cx="24" cy="20" r="8" stroke-dasharray="2 2.5"/><path d="M18 30l-3 12 9-5 9 5-3-12"/><path d="M20.5 20l2.5 2.5 4.5-5"/></svg></div>
-          <div class="cert-body">
-            <span class="idx">DEC 2026</span>
-            <h3><bdi>IT Essentials 8</bdi></h3>
-            <p data-en="Cisco Networking Academy · Digital Technical College for Girls in Riyadh">أكاديمية سيسكو للشبكات · الكلية التقنية الرقمية للبنات بالرياض</p>
-            <dl class="kv">
-              <dt data-en="Type">النوع</dt><dd data-en="Certificate of completion · Cisco">شهادة إتمام · Cisco</dd>
-              <dt data-en="Credential ID">رقم الشهادة</dt><dd class="ltr cert-id">784fd134-4b41-4fbb-a1e5-163315ca73d8</dd>
-            </dl>
+        <article class="card cert rv">
+          <button class="cert-img" type="button" data-full="assets/img/cert-ite8.jpg" aria-label="Open the certificate"><img src="assets/img/cert-ite8.jpg" width="1400" height="948" decoding="async" alt="IT Essentials 8 certificate of completion" loading="lazy"></button>
+          <div>
+            <span class="meta ltr">DEC 2026 · CISCO</span>
+            <h3 class="ltr-h">IT Essentials 8</h3>
+            <p data-en="Cisco Networking Academy, through the Digital Technical College for Girls in Riyadh. Hardware, operating systems, networking basics and troubleshooting.">أكاديمية سيسكو للشبكات، عن طريق الكلية التقنية الرقمية للبنات بالرياض. مكونات الحاسب، وأنظمة التشغيل، وأساسيات الشبكات، وحل المشاكل.</p>
+            <span class="id ltr">ID 784fd134-4b41-4fbb-a1e5-163315ca73d8</span>
           </div>
         </article>
-        <article class="card cert reveal">
-          <div class="seal" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="24" cy="20" r="12"/><circle cx="24" cy="20" r="8" stroke-dasharray="2 2.5"/><path d="M18 30l-3 12 9-5 9 5-3-12"/><path d="M20.5 20l2.5 2.5 4.5-5"/></svg></div>
-          <div class="cert-body">
-            <span class="idx">OCT 2026</span>
+        <article class="card cert rv">
+          <button class="cert-img" type="button" data-full="assets/img/cert-cyber.jpg" aria-label="Open the certificate"><img src="assets/img/cert-cyber.jpg" width="1400" height="990" decoding="async" alt="Introduction to Cybersecurity training certificate, TVTC" loading="lazy"></button>
+          <div>
+            <span class="meta ltr">OCT 2026 · TVTC · 16 H</span>
             <h3 data-en="Introduction to Cybersecurity">مقدمة في الأمن السيبراني</h3>
-            <p data-en="Technical and Vocational Training Corporation (TVTC)">المؤسسة العامة للتدريب التقني والمهني</p>
-            <dl class="kv">
-              <dt data-en="Type">النوع</dt><dd data-en="Training program · 16 hours">برنامج تدريبي · 16 ساعة</dd>
-              <dt data-en="Credential ID">رقم الشهادة</dt><dd class="ltr">48/9086/31156</dd>
-            </dl>
-          </div>
-        </article>
-        <article class="card cert reveal next-cert">
-          <div class="seal" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 3"><circle cx="24" cy="24" r="16"/><path d="M24 17v14M17 24h14"/></svg></div>
-          <div class="cert-body">
-            <span class="idx" data-en="NEXT">التالي</span>
-            <h3 data-en="More on the way">المزيد قريبًا</h3>
-            <p data-en="I keep learning, and each new certification will appear here.">أواصل التعلّم، وستُضاف كل شهادة جديدة هنا.</p>
+            <p data-en="Technical and Vocational Training Corporation. A 16-hour training program.">المؤسسة العامة للتدريب التقني والمهني. برنامج تدريبي مدته 16 ساعة.</p>
+            <span class="id ltr">ID 48/9086/31156</span>
           </div>
         </article>
       </div>
     </div>
   </section>
 
+
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker" data-en="Tools">الأدوات</span>
+        <h2 data-en="Languages and tools I use">اللغات والأدوات اللي أستخدمها</h2>
+      </div>
+      <div class="stack rv">
+          <div class="stack-row"><div class="stack-k"><span class="tool-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><span data-en="Languages">لغات البرمجة</span></div><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Arduino C++</span></div></div>
+          <div class="stack-row"><div class="stack-k"><span class="tool-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="9"/><path pathLength="1" d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><span data-en="Web development">تطوير الويب</span></div><div class="tags"><span>Responsive design</span><span>IndexedDB</span><span>Service Worker</span></div></div>
+          <div class="stack-row"><div class="stack-k"><span class="tool-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="5" y="10" width="14" height="10" rx="2"/><path pathLength="1" d="M8 10V7a4 4 0 018 0v3"/><circle pathLength="1" cx="12" cy="15" r="1.3"/></svg></span><span data-en="Security">الأمن السيبراني</span></div><div class="tags"><span>Secure coding</span><span>OWASP Top 10</span><span>CWE</span><span>NCA ECC</span></div></div>
+          <div class="stack-row"><div class="stack-k"><span class="tool-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="6" y="6" width="12" height="12" rx="2"/><path pathLength="1" d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/><circle pathLength="1" cx="12" cy="12" r="2"/></svg></span><span data-en="Hardware &amp; IoT">الأجهزة وإنترنت الأشياء</span></div><div class="tags"><span>ESP8266 / NodeMCU</span><span>Arduino IDE</span><span>Sensors</span><span>OpenSCAD</span><span>3D printing</span></div></div>
+          <div class="stack-row"><div class="stack-k"><span class="tool-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="3" y="4" width="18" height="12" rx="2"/><path pathLength="1" d="M8 20h8M12 16v4"/></svg></span><span data-en="Computers &amp; networks">الحاسب والشبكات</span></div><div class="tags"><span>Hardware</span><span>Operating systems</span><span>Networking basics</span><span>Troubleshooting</span></div></div>
+          <div class="stack-row"><div class="stack-k"><span class="tool-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="6" cy="6" r="2.5"/><circle pathLength="1" cx="6" cy="18" r="2.5"/><circle pathLength="1" cx="18" cy="9" r="2.5"/><path pathLength="1" d="M6 8.5v7M18 11.5c0 4-6 3-10.5 5.5"/></svg></span><span data-en="Tools &amp; deployment">أدوات التطوير والنشر</span></div><div class="tags"><span>Git &amp; GitHub</span><span>GitHub Pages</span><span>Netlify</span><span>AI-assisted development</span></div></div>
+          <div class="stack-row"><div class="stack-k"><span class="tool-ico"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span><span data-en="Strengths">نقاط القوة</span></div><div class="tags"><span data-en="Explaining tech simply">تبسيط التقنية</span><span data-en="Arabic &amp; English">العربية والإنجليزية</span><span data-en="Writing &amp; presenting">الكتابة والعرض</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
   <section id="journey">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="num gold">06</span><h2 data-en="Journey">المسيرة</h2></div>
-      <ol class="timeline reveal">
-        <li><time>DEC 2026</time><h3 data-en="Passed the first screening at STIEX 2026">اجتياز الفرز الأول في المعرض السعودي للاختراع والابتكار التقني 2026</h3><p data-en="Primary nominee in the technology track, first screening.">ترشيح أساسي في المسار التقني في الفرز الأول.</p></li>
-        <li><time>NOV 2026</time><h3 data-en="Launched “Vulnerability of the Week”">إطلاق سلسلة «ثغرة الأسبوع»</h3><p data-en="A weekly LinkedIn series on common web vulnerabilities.">سلسلة أسبوعية على لينكدإن عن ثغرات الويب الشائعة.</p></li>
-        <li><time>NOV 2026</time><h3 data-en="Submitted CodeShield to STIEX 2026">تقديم كودشيلد في المعرض السعودي للاختراع والابتكار التقني 2026</h3><p data-en="With a technical report, a poster and a demo video.">مع تقرير فني، وملصق علمي، وفيديو تعريفي.</p></li>
-        <li><time>OCT 2026</time><h3 data-en="Completed “Introduction to Cybersecurity”">إكمال برنامج «مقدمة في الأمن السيبراني»</h3><p data-en="A 16-hour training program, Technical and Vocational Training Corporation.">برنامج تدريبي مدته 16 ساعة، المؤسسة العامة للتدريب التقني والمهني.</p></li>
-        <li><time>SEP 2026</time><h3 data-en="Built the first CodeShield prototype">بناء النموذج الأولي لكودشيلد</h3><p data-en="The idea where it all began.">الفكرة التي بدأ منها كل شيء.</p></li>
-        <li><time>AUG 2026</time><h3 data-en="Started the Software Technology diploma">بدء دبلوم تقنية البرمجيات</h3><p data-en="Digital Technical College for Girls, Riyadh.">الكلية التقنية الرقمية للبنات بالرياض.</p></li>
+      <div class="head rv">
+        <span class="kicker" data-en="Journey">المسيرة</span>
+        <h2 data-en="So far">لين الحين</h2>
+      </div>
+      <ol class="timeline rv">
+        <li><time class="ltr">DEC 2026</time><h3 data-en="Built Khuta">بنيت «خُطى»</h3><p data-en="A prototype post that warns pilgrims about the ground's heat, with a website and an organizers' dashboard.">نموذج عمود ينبّه الحجاج من حرارة الأرض، مع موقع ولوحة للمنظّمين.</p></li>
+        <li><time class="ltr">DEC 2026</time><h3 data-en="Completed IT Essentials 8">أنهيت IT Essentials 8</h3><p data-en="Certificate of completion, Cisco Networking Academy.">شهادة إتمام من أكاديمية سيسكو للشبكات.</p></li>
+        <li><time class="ltr">DEC 2026</time><h3 data-en="CodeShield passed the first screening at STIEX 2026">كودشيلد اجتاز الفرز الأول في المعرض السعودي للاختراع والابتكار التقني 2026</h3><p data-en="Technology track.">المسار التقني.</p></li>
+        <li><time class="ltr">NOV 2026</time><h3 data-en="Submitted CodeShield to STIEX 2026">قدّمت كودشيلد في المعرض</h3><p data-en="With a technical report, a poster and a demo video.">مع تقرير فني، وملصق، وفيديو تعريفي.</p></li>
+        <li><time class="ltr">OCT 2026</time><h3 data-en="Completed Introduction to Cybersecurity">أنهيت «مقدمة في الأمن السيبراني»</h3><p data-en="16 hours, Technical and Vocational Training Corporation.">16 ساعة، المؤسسة العامة للتدريب التقني والمهني.</p></li>
+        <li><time class="ltr">SEP 2026</time><h3 data-en="Built the first CodeShield prototype">بنيت أول نموذج لكودشيلد</h3><p data-en="Where it all started.">من هنا بدأ كل شي.</p></li>
+        <li><time class="ltr">AUG 2026</time><h3 data-en="Started the Software Technology &amp; Web Systems Development diploma">بديت دبلوم تقنية البرمجيات وتطوير أنظمة الويب</h3><p data-en="Digital Technical College for Girls, Riyadh.">الكلية التقنية الرقمية للبنات بالرياض.</p></li>
       </ol>
     </div>
   </section>
 
+  <!-- CONTACT -->
   <section id="contact">
     <div class="wrap">
-      <div class="card contact reveal">
-        <span class="eyebrow">Contact</span>
-        <h2 data-en="Let's work together">تواصل معي</h2>
-        <p data-en="I'm open to internships, training and collaborations in web development and cybersecurity. I'd be glad to hear from you.">متاحة لفرص التدريب والتعاون في مجالَي تطوير الويب والأمن السيبراني، ويسعدني تواصلك.</p>
+      <div class="card contact rv">
+        <svg class="contact-stars" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path class="tw" style="animation-delay:-0.0s" transform="translate(60 72) scale(1)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-0.6s" transform="translate(140 312) scale(0.6)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-1.2s" transform="translate(900 56) scale(0.7)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-1.8s" transform="translate(950 280) scale(1.1)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-2.4s" transform="translate(800 352) scale(0.5)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-3.0s" transform="translate(240 180) scale(0.45)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="tw" style="animation-delay:-3.6s" transform="translate(700 120) scale(0.4)" d="M0 -15 Q2.2 -2.2 15 0 Q2.2 2.2 0 15 Q-2.2 2.2 -15 0 Q-2.2 -2.2 0 -15Z"/><path class="shoot" d="M820 60 L700 120"/></svg>
+        <span class="kicker" data-en="Let's talk">خلنا نتواصل</span>
+        <h2 data-en="I'm looking for an internship where I can learn and build real solutions with a team.">أدوّر على فرصة تدريب أتعلم فيها، وأبني حلول حقيقية مع فريق.</h2>
+        <p data-en="If your team has a training opportunity in web development or cybersecurity, I'd be glad to hear from you.">إذا عندكم فرصة تدريب في تطوير الويب أو الأمن السيبراني، يسعدني تتواصلون معي.</p>
         <div class="cta">
-          <a class="btn primary" href="mailto:lamisalanazi21@gmail.com"><span class="ltr">lamisalanazi21@gmail.com</span></a>
-          <a class="btn" href="assets/Lamis-Al-Anazi-CV.pdf" target="_blank" rel="noopener"><span class="dl">↓</span> <span data-en="CV (PDF)">السيرة الذاتية (PDF)</span></a>
-          <a class="btn" href="https://www.linkedin.com/in/lamis-alanazi" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://github.com/lamis-alanazi" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn primary" href="https://www.linkedin.com/in/lamis-alanazi" target="_blank" rel="noopener"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="3" y="3" width="18" height="18" rx="3"/><path pathLength="1" d="M8 10v6M8 7.5v.01M12 16v-6M12 13c0-2 4-3 4 0v3"/></svg> LinkedIn</a>
+          <a class="btn" href="mailto:lamisalanazi21@gmail.com"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="3" y="5" width="18" height="14" rx="2"/><path pathLength="1" d="M3 7l9 6 9-6"/></svg> <span data-en="Email me">راسلني</span> <span class="ltr dim">lamisalanazi21@gmail.com</span></a>
+          <button class="btn copy" type="button" data-copy="lamisalanazi21@gmail.com"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="8" y="8" width="12" height="12" rx="2"/><path pathLength="1" d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/></svg> <span class="copy-t" data-en="Copy email">نسخ الإيميل</span></button>
+          <a class="btn" href="assets/Lamis-Al-Anazi-CV.pdf" target="_blank" rel="noopener"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M6 3h8l4 4v14H6z"/><path pathLength="1" d="M14 3v4h4M12 11v6M9.5 14.5L12 17l2.5-2.5"/></svg> <span data-en="CV (PDF)">السيرة الذاتية</span></a>
+          <a class="btn" href="https://github.com/lamis-alanazi" target="_blank" rel="noopener"><svg class="ico-d" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 00-6.2 0C6.6 2.8 5.6 3.1 5.6 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004.2 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg> GitHub</a>
         </div>
       </div>
     </div>
@@ -251,11 +474,11 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <span class="ltr">© <span id="year">2026</span> Lamis Al-Anazi</span>
-    <nav><a href="https://www.linkedin.com/in/lamis-alanazi" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/lamis-alanazi" target="_blank" rel="noopener">GitHub</a><a href="mailto:lamisalanazi21@gmail.com" data-en="Email">البريد</a></nav>
-  </div>
+  <div class="wrap foot-in"><span data-en="© 2026 Lamis Al-Anazi · Riyadh">© 2026 لميس العنزي · الرياض</span><img src="assets/img/mark.svg?v=27" width="18" height="18" alt=""></div>
 </footer>
-<script src="assets/main.js"></script>
+
+<button class="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="lightbox" aria-hidden="true"><img alt=""></div>
+<script src="assets/site.js?v=30"></script>
 </body>
 </html>
