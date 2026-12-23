@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../assets/img/la.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=31">
+<link rel="stylesheet" href="../assets/site.css?v=32">
 <noscript><style>.rv{opacity:1;transform:none;filter:none;clip-path:none}.intro-screen{display:none}</style></noscript>
 </head>
 <body>
@@ -374,14 +374,15 @@
         </div>
         <div class="p-grid">
           <div class="gallery" data-gallery>
-            <div class="frame">
-              <img class="main" src="../assets/img/suraa-app.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Suraa on iPhone: the daily page, a focus session and the planet">
+            <div class="frame su-stage">
+              <div class="su-phone"><img class="main" src="../assets/img/suraa-s-home.jpg" width="626" height="1360" loading="lazy" decoding="async" alt="Suraa: the daily page with Lamaa and today's habits"></div>
             </div>
-            <div class="tabs">
-              <button type="button" class="on" data-src="../assets/img/suraa-app.jpg" data-alt="Suraa on iPhone: the daily page, a focus session and the planet" data-en="The app">التطبيق</button>
-              <button type="button" data-src="../assets/img/suraa-focus.jpg" data-alt="A focus session starts with a rocket launch" data-en="Focus trip">رحلة التركيز</button>
-              <button type="button" data-src="../assets/img/suraa-lamaa.jpg" data-alt="Lamaa the star, and the planet you decorate" data-en="Lamaa &amp; the planet">لمعة والكوكب</button>
-              <button type="button" data-src="../assets/img/suraa-site.jpg" data-alt="The Suraa website" data-en="Website">الموقع</button>
+            <div class="tabs su-tabs">
+              <button type="button" class="on" aria-pressed="true" data-src="../assets/img/suraa-s-home.jpg" data-alt="Suraa: the daily page with Lamaa and today's habits"><img class="su-th home" src="../assets/img/suraa-s-home.jpg" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="My day">يومي</span></button>
+              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-focus.jpg" data-alt="Suraa: a focus session with its countdown"><img class="su-th focus" src="../assets/img/suraa-s-focus.jpg" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Focus">التركيز</span></button>
+              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-rocket.jpg" data-alt="Suraa: the rocket that takes off when a session starts"><img class="su-th rocket" src="../assets/img/suraa-s-rocket.jpg" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Rocket">الصاروخ</span></button>
+              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-planet.jpg" data-alt="Suraa: the planet you decorate"><img class="su-th planet" src="../assets/img/suraa-s-planet.jpg" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Planet">كوكبي</span></button>
+              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-pal.jpg" data-alt="Suraa: feeding Lamaa the star"><img class="su-th pal" src="../assets/img/suraa-s-pal.jpg" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Lamaa">لمعة</span></button>
             </div>
           </div>
           <div class="p-text">
@@ -389,14 +390,14 @@
               <p data-en="Starting a habit is easy, keeping it is hard. And when you sit down to study, your phone is the first thing that pulls you away.">نبدأ العادة بحماس، وبعد كم يوم نتركها. وإذا جلسنا نذاكر، الجوال أول شي يشتتنا.</p></div>
             <span class="lbl" data-en="What I built">وش بنيت</span>
             <p data-en="An iPhone and iPad app that turns habits and focus into a journey in space. Every habit you finish lights up your planet, and every focus session is a rocket trip with Lamaa, a little star who keeps you company.">تطبيق للآيفون والآيباد يحوّل العادات والتركيز إلى رحلة في الفضاء. كل عادة تنجزها تنوّر كوكبك، وكل جلسة تركيز رحلة بالصاروخ مع لمعة، النجمة اللي ترافقك.</p>
+            <ol class="flow su-flow">
+              <li><span data-en="<b>Finish</b> a habit and your planet lights up"><b>أنجز</b> عادتك وينوّر كوكبك</span></li>
+              <li><span data-en="<b>Focus</b> and the rocket takes off with you"><b>ركّز</b> وينطلق الصاروخ معك</span></li>
+              <li><span data-en="<b>Collect</b> light and seeds from what you do"><b>اجمع</b> ضوء وبذور من إنجازك</span></li>
+              <li><span data-en="<b>Decorate</b> your planet with Saudi touches"><b>زيّن</b> كوكبك بلمسات سعودية</span></li>
+            </ol>
           </div>
         </div>
-        <ol class="flow wide">
-          <li data-en="<b>Finish</b> a habit and your planet lights up"><b>أنجز</b> عادتك وينوّر كوكبك</li>
-          <li data-en="<b>Focus</b> and the rocket takes off with you"><b>ركّز</b> وينطلق الصاروخ معك</li>
-          <li data-en="<b>Collect</b> light and seeds from what you do"><b>اجمع</b> ضوء وبذور من إنجازك</li>
-          <li data-en="<b>Decorate</b> your planet with Saudi touches"><b>زيّن</b> كوكبك بلمسات سعودية</li>
-        </ol>
         <details class="more">
           <summary><span data-en="What I did, in detail">وش سويت بالتفصيل</span></summary>
           <ul class="did">
