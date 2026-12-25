@@ -666,3 +666,17 @@ footer .foot-in img{ filter:drop-shadow(0 0 5px rgba(242,199,211,.6)); }
 @media (max-width:600px){ .su-tabs{ gap:6px; } .su-tabs button{ font-size:12px; border-radius:13px; padding:5px 2px 7px; } .su-stage{ padding:22px 12px; } }
 .su-flow li b{ color:var(--ink); }
 @media (min-width:901px){ #p-suraa .p-text{ align-self:center; } }
+
+/* v2.9 Suraa card: same frame, tabs, steps and track as the other projects */
+.su-art{ aspect-ratio:16/10; overflow:hidden; background:radial-gradient(60% 60% at 50% 48%,rgba(255,190,220,.30),transparent 75%),linear-gradient(#1d1244,#4b2a6b 65%,#84497a); }
+.su-land{ position:absolute; height:98%; width:auto; max-width:none; left:50%; top:-7%; transform:translateX(-50%); transition:opacity .25s, transform .5s var(--ease); }
+.su-land.swap{ opacity:0; transform:translateX(-50%) translateY(-10px) scale(.97); }
+.su-tip{ position:absolute; top:14px; inset-inline-start:16px; display:flex; flex-direction:column; padding:8px 14px; border-radius:14px; background:rgba(16,9,36,.72); border:1px solid rgba(255,255,255,.14); font-size:13px; line-height:1.55; color:var(--muted); }
+.su-tip b{ color:#ffcfae; font-size:14.5px; }
+.su-pick{ position:absolute; inset-inline:16px; bottom:12px; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:6px 14px; border-radius:999px; background:rgba(16,9,36,.78); font-size:13.5px; color:var(--ink); }
+.su-pick div{ display:flex; gap:6px; flex:1; justify-content:space-between; max-width:380px; }
+.su-pick button{ flex:0 1 42px; height:auto; aspect-ratio:1; box-sizing:border-box; min-width:0; padding:3px; border-radius:50%; border:2px solid transparent; background:none; cursor:pointer; transition:border-color .2s, transform .2s; }
+.su-pick button img{ width:100%; height:auto; aspect-ratio:1; object-fit:contain; display:block; }
+.su-pick button:hover{ transform:translateY(-2px); } .su-pick [aria-pressed=true]{ border-color:#ffbe94; }
+.su-pals span{ color:#ffcfae; border-color:rgba(255,190,148,.3); background:rgba(255,190,148,.07); } .su-pals small{ font-family:var(--ar); }
+@media (max-width:600px){ .su-art{ aspect-ratio:1/1; } .su-land{ height:84%; top:3%; } .su-pick{ inset-inline:10px; padding:5px 8px; } .su-pick > span{ display:none; } .su-pick div{ max-width:none; gap:2px; } .su-pick button{ flex-basis:40px; padding:2px; } .su-tip{ top:10px; inset-inline-start:10px; padding:6px 12px; } }

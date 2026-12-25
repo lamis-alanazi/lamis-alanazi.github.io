@@ -331,3 +331,18 @@ document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click"
   timer = setTimeout(tick, 3500);
   new MutationObserver(() => { if (root.lang === lang) return; lang = root.lang; clearTimeout(timer); i = 0; del = true; n = Array.from(P[lang === "en" ? "en" : "ar"][0]).length; el.textContent = P[lang === "en" ? "en" : "ar"][0]; timer = setTimeout(tick, 3000); }).observe(root,{attributes:true,attributeFilter:["lang"]});
 })();
+
+/* Suraa: pick a planet, see its land */
+(() => {
+  const land = document.getElementById("suLand"); if (!land) return;
+  const all = [...document.querySelectorAll(".su-pick button")], T = document.getElementById("suT"), S = document.getElementById("suS");
+  let cur = all[0];
+  const say = () => { const e = document.documentElement.lang === "en" ? 1 : 0; T.textContent = cur.dataset.t.split("|")[e]; S.textContent = cur.dataset.s.split("|")[e]; };
+  all.forEach(b => b.addEventListener("click", () => {
+    if (b === cur) return; cur = b;
+    all.forEach(o => o.setAttribute("aria-pressed", o === b)); say(); land.classList.add("swap");
+    const im = new Image(); im.src = "../assets/img/suraa-l-" + b.dataset.w + ".avif";
+    im.onload = im.onerror = () => { if (cur === b) setTimeout(() => { if (cur === b){ land.src = im.src; land.classList.remove("swap"); } }, 160); };
+  }));
+  const l = document.getElementById("langBtn"); if (l) l.addEventListener("click", say); say();
+})();

@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../assets/img/la.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=32">
+<link rel="stylesheet" href="../assets/site.css?v=33">
 <noscript><style>.rv{opacity:1;transform:none;filter:none;clip-path:none}.intro-screen{display:none}</style></noscript>
 </head>
 <body>
@@ -340,8 +340,8 @@
             <li class="done"><b data-en="Website &amp; dashboard">الموقع ولوحة المنظّم</b></li>
             <li class="done"><b data-en="Device firmware">برنامج الجهاز</b></li>
             <li class="done"><b data-en="Enclosure design">تصميم العلبة</b></li>
-            <li class="now"><b data-en="Getting the parts">تجميع القطع</b><small data-en="now">الحين</small></li>
-            <li><b data-en="Assembly &amp; indoor test">التركيب والتجربة</b></li>
+            <li class="done"><b data-en="Getting the parts">تجميع القطع</b></li>
+            <li class="now"><b data-en="Assembly &amp; indoor test">التركيب والتجربة</b><small data-en="now">الحين</small></li>
             <li><b data-en="Test on real asphalt">التجربة على الأسفلت</b></li>
           </ol>
         </div>
@@ -351,7 +351,7 @@
             <li data-en="<b>The website and dashboard:</b> a walkway heat map where you move the time of day and see the hottest spots. The numbers are illustrative until the real measurements are in."><b>الموقع ولوحة المنظّم:</b> خريطة حرارية للممر، تحرك الوقت وتشوف أحر النقاط. الأرقام حاليًا توضيحية لين يكتمل القياس الحقيقي.</li>
             <li data-en="<b>The firmware:</b> written for the ESP8266 (NodeMCU) in Arduino IDE. It reads the sensor, shows the state on the screen and lights, and sends the reading."><b>برنامج الجهاز:</b> كتبته لـ ESP8266 (NodeMCU) بـ Arduino IDE: يقرأ الحساس، ويعرض الحالة على الشاشة واللمبات، ويرسل القراءة.</li>
             <li data-en="<b>The enclosure:</b> designed in OpenSCAD for 3D printing, with a mihrab-arch front, in white PETG that handles heat better."><b>العلبة:</b> صممتها بـ OpenSCAD للطباعة ثلاثية الأبعاد، بواجهة على شكل قوس محراب، وخامة PETG بيضاء تتحمل الحرارة أكثر.</li>
-            <li data-en="<b>Next step:</b> assemble the parts, test indoors and then on real asphalt, and compare the readings with a handheld infrared thermometer."><b>الخطوة الجاية:</b> أركّب القطع، وأجرب الجهاز داخل وبعدين على إسفلت حقيقي، وأقارن قراءاته بجهاز قياس يدوي.</li>
+            <li data-en="<b>Now:</b> the parts are all here. I assemble them, test indoors and then on real asphalt, and compare the readings with a handheld infrared thermometer."><b>الحين:</b> اكتملت القطع. أركّبها، وأجرب الجهاز داخل وبعدين على إسفلت حقيقي، وأقارن قراءاته بجهاز قياس يدوي.</li>
             <li data-en="<b>Build:</b> HTML, CSS, JavaScript and Arduino C++, with help from AI coding tools."><b>البناء:</b> HTML وCSS وJavaScript وArduino C++، واستعنت بأدوات الذكاء الاصطناعي في البرمجة.</li>
           </ul>
         </details>
@@ -374,15 +374,21 @@
         </div>
         <div class="p-grid">
           <div class="gallery" data-gallery>
-            <div class="frame su-stage">
-              <div class="su-phone"><img class="main" src="../assets/img/suraa-s-home.jpg?v=2" width="626" height="1360" loading="lazy" decoding="async" alt="Suraa: the daily page with Lamaa and today's habits"></div>
+            <div class="frame art-frame">
+              <div class="art su-art" role="group" aria-label="Interactive: pick one of Suraa's seven planets and see its land">
+                <img class="su-land" id="suLand" src="../assets/img/suraa-l-rose.avif" width="1300" height="1120" loading="lazy" decoding="async" alt="A planet's land in Suraa, arranged with a mud house, trees and a pond">
+                <div class="su-tip" aria-live="polite"><b id="suT">كوكب لمعة</b><span id="suS">حوله حلقة نجوم</span></div>
+                <div class="su-pick"><span data-en="Pick a planet">اختر كوكب</span><div><button type="button" data-w="rose" data-t="كوكب لمعة|Lamaa’s planet" data-s="حوله حلقة نجوم|inside a ring of stars" aria-pressed="true" aria-label="كوكب لمعة · Lamaa’s planet"><img src="../assets/img/suraa-o-rose.avif" width="160" height="160" loading="lazy" alt=""></button><button type="button" data-w="sea" data-t="كوكب البحر|Sea planet" data-s="والموج يلف حوله|with waves all around" aria-pressed="false" aria-label="كوكب البحر · Sea planet"><img src="../assets/img/suraa-o-sea.avif" width="160" height="160" loading="lazy" alt=""></button><button type="button" data-w="mint" data-t="الكوكب الأخضر|Green planet" data-s="ينزل منه شلال|with a waterfall off its edge" aria-pressed="false" aria-label="الكوكب الأخضر · Green planet"><img src="../assets/img/suraa-o-mint.avif" width="160" height="160" loading="lazy" alt=""></button><button type="button" data-w="sand" data-t="كوكب الرمل|Sand planet" data-s="تمر عليه زوبعة|where a whirlwind passes by" aria-pressed="false" aria-label="كوكب الرمل · Sand planet"><img src="../assets/img/suraa-o-sand.avif" width="160" height="160" loading="lazy" alt=""></button><button type="button" data-w="snow" data-t="كوكب الثلج|Snow planet" data-s="فوقه الشفق|under the northern lights" aria-pressed="false" aria-label="كوكب الثلج · Snow planet"><img src="../assets/img/suraa-o-snow.avif" width="160" height="160" loading="lazy" alt=""></button><button type="button" data-w="berry" data-t="كوكب الفراولة|Strawberry planet" data-s="الفراولات تطفو حوله|with floating strawberries" aria-pressed="false" aria-label="كوكب الفراولة · Strawberry planet"><img src="../assets/img/suraa-o-berry.avif" width="160" height="160" loading="lazy" alt=""></button><button type="button" data-w="lava" data-t="كوكب الحمم|Lava planet" data-s="جنبه بركان|beside a volcano" aria-pressed="false" aria-label="كوكب الحمم · Lava planet"><img src="../assets/img/suraa-o-lava.avif" width="160" height="160" loading="lazy" alt=""></button></div></div>
+              </div>
+              <img class="main hide" src="../assets/img/suraa-w-day.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Suraa: the daily page, today's habits and progress">
             </div>
-            <div class="tabs su-tabs">
-              <button type="button" class="on" aria-pressed="true" data-src="../assets/img/suraa-s-home.jpg?v=2" data-alt="Suraa: the daily page with Lamaa and today's habits"><img class="su-th home" src="../assets/img/suraa-s-home.jpg?v=2" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="My day">يومي</span></button>
-              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-focus.jpg?v=2" data-alt="Suraa: a focus session with its countdown"><img class="su-th focus" src="../assets/img/suraa-s-focus.jpg?v=2" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Focus">التركيز</span></button>
-              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-rocket.jpg" data-alt="Suraa: the rocket that takes off when a session starts"><img class="su-th rocket" src="../assets/img/suraa-s-rocket.jpg" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Rocket">الصاروخ</span></button>
-              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-planet.jpg?v=2" data-alt="Suraa: the planet's flat land you arrange"><img class="su-th planet" src="../assets/img/suraa-s-planet.jpg?v=2" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Planet">كوكبي</span></button>
-              <button type="button" aria-pressed="false" data-src="../assets/img/suraa-s-pal.jpg?v=2" data-alt="Suraa: feeding Lamaa the star"><img class="su-th pal" src="../assets/img/suraa-s-pal.jpg?v=2" width="626" height="1360" loading="lazy" decoding="async" alt=""><span data-en="Lamaa">لمعة</span></button>
+            <div class="tabs">
+              <button type="button" class="on" data-art="" data-en="✦ Try it">✦ جرّبها</button>
+              <button type="button" data-src="../assets/img/suraa-w-day.jpg" data-alt="Suraa: the daily page, today's habits and progress" data-en="My day">يومي</button>
+              <button type="button" data-src="../assets/img/suraa-w-focus.jpg" data-alt="Suraa: the rocket, a focus session and choosing its length" data-en="Focus">التركيز</button>
+              <button type="button" data-src="../assets/img/suraa-w-planet.jpg" data-alt="Suraa: the planet, its flat land and the items" data-en="Planet">كوكبي</button>
+              <button type="button" data-src="../assets/img/suraa-w-pals.jpg" data-alt="Suraa: Suhail, Lamaa and Shibl, each in its own place" data-en="Companions">الرفقاء</button>
+              <button type="button" data-src="../assets/img/suraa-w-friends.jpg" data-alt="Suraa: friends and the weekly leaderboard" data-en="Friends">الأصدقاء</button>
             </div>
           </div>
           <div class="p-text">
@@ -390,13 +396,30 @@
               <p data-en="Starting a habit is easy, keeping it is hard. And when you sit down to study, your phone is the first thing that pulls you away.">نبدأ العادة بحماس، وبعد كم يوم نتركها. وإذا جلسنا نذاكر، الجوال أول شي يشتتنا.</p></div>
             <span class="lbl" data-en="What I built">وش بنيت</span>
             <p data-en="An iPhone and iPad app that turns habits and focus into a journey in space. Every habit you finish lights up your planet, and every focus session is a rocket trip with Lamaa, a little star who keeps you company.">تطبيق للآيفون والآيباد يحوّل العادات والتركيز إلى رحلة في الفضاء. كل عادة تنجزها تنوّر كوكبك، وكل جلسة تركيز رحلة بالصاروخ مع لمعة، النجمة اللي ترافقك.</p>
-            <ol class="flow su-flow">
-              <li><span data-en="<b>Finish</b> a habit and your planet lights up"><b>أنجز</b> عادتك وينوّر كوكبك</span></li>
-              <li><span data-en="<b>Focus</b> and the rocket takes off with you"><b>ركّز</b> وينطلق الصاروخ معك</span></li>
-              <li><span data-en="<b>Collect</b> light and seeds from what you do"><b>اجمع</b> ضوء وبذور من إنجازك</span></li>
-              <li><span data-en="<b>Decorate</b> your planet’s land with Saudi touches"><b>زيّن</b> أرض كوكبك بلمسات سعودية</span></li>
-            </ol>
+            <div class="states su-pals">
+              <span><b data-en="Lamaa">لمعة</b><small data-en="a star">نجمة</small></span>
+              <span><b data-en="Suhail">سهيل</b><small data-en="a falcon">صقر</small></span>
+              <span><b data-en="Shibl">شبل</b><small data-en="a lion cub">أسد صغير</small></span>
+            </div>
           </div>
+        </div>
+        <ol class="flow wide">
+          <li data-en="<b>Finish</b> a habit and your planet lights up"><b>أنجز</b> عادتك وينوّر كوكبك</li>
+          <li data-en="<b>Focus</b> and the rocket takes off with you"><b>ركّز</b> وينطلق الصاروخ معك</li>
+          <li data-en="<b>Collect</b> light and seeds from what you do"><b>اجمع</b> ضوء وبذور من إنجازك</li>
+          <li data-en="<b>Decorate</b> your planet’s land with Saudi touches"><b>زيّن</b> أرض كوكبك بلمسات سعودية</li>
+        </ol>
+        <div class="track">
+          <div class="track-head"><span class="lbl" data-en="Where Suraa is now">سُرى: وين وصلت؟</span><small data-en="Updated Dec 2026">آخر تحديث: ديسمبر 2026</small></div>
+          <ol class="steps">
+            <li class="done"><b data-en="Idea &amp; name">الفكرة والاسم</b></li>
+            <li class="done"><b data-en="Characters &amp; 3D world">الشخصيات والعالم</b></li>
+            <li class="done"><b data-en="Habits &amp; focus">العادات والتركيز</b></li>
+            <li class="done"><b data-en="Friends &amp; planets">الأصدقاء والكواكب</b></li>
+            <li class="done"><b data-en="Website">الموقع</b></li>
+            <li class="now"><b data-en="Testing on devices">التجربة على الأجهزة</b><small data-en="now">الحين</small></li>
+            <li><b data-en="App Store release">النشر على App Store</b></li>
+          </ol>
         </div>
         <details class="more">
           <summary><span data-en="What I did, in detail">وش سويت بالتفصيل</span></summary>
@@ -414,8 +437,7 @@
           <div class="tags"><span>iOS</span><span>Swift</span><span>JavaScript</span><span>Three.js</span><span>UI design</span></div>
           <div class="p-links">
             <a class="btn primary sm" href="https://suraa-app.pages.dev" target="_blank" rel="noopener"><span data-en="Visit the website">زُر موقع سُرى</span> ↗</a>
-            <a class="btn sm" href="https://x.com/suraa_app" target="_blank" rel="noopener" aria-label="Suraa on X"><span data-en="Follow on X">تابع سُرى على X</span> ↗</a>
-            <a class="btn sm" href="https://www.linkedin.com/company/suraa-app" target="_blank" rel="noopener" aria-label="Suraa on LinkedIn">LinkedIn ↗</a>
+            <a class="btn sm" href="../projects/suraa.html" aria-label="تفاصيل مشروع سُرى · Suraa case study"><span data-en="Case study">تفاصيل المشروع</span></a>
             <a class="btn sm" href="https://github.com/lamis-alanazi/suraa" target="_blank" rel="noopener" aria-label="Suraa on GitHub">GitHub ↗</a>
           </div>
         </div>
@@ -537,6 +559,6 @@
 
 <button class="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 <div class="lightbox" aria-hidden="true"><img alt=""></div>
-<script src="../assets/site.js?v=30"></script>
+<script src="../assets/site.js?v=31"></script>
 </body>
 </html>
